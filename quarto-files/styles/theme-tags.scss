@@ -1,0 +1,209 @@
+/*-- scss:mixins --*/
+
+$tag-badge-font-size: 0.42em;
+$tag-badge-letter-spacing: 0.08em;
+$tag-badge-padding: 0.18em 0.5em 0.16em;
+$tag-badge-radius: 999px;
+$tag-badge-gap: 0.55em;
+
+$tone-main: #4d5a6a;
+$tone-digression: #6b7280;
+$tone-detail: #355c7d;
+$tone-cut: #8a5a44;
+$tone-aside: #68727f;
+$tone-paper-seed: #6c7a62;
+
+@mixin title-badge($label, $tone, $background-alpha: 0.08, $border-alpha: 0.22, $text-alpha: 0.9) {
+  content: $label;
+  display: inline-block;
+  margin-left: $tag-badge-gap;
+  padding: $tag-badge-padding;
+  border: 1px solid rgba($tone, $border-alpha);
+  border-radius: $tag-badge-radius;
+  background: rgba($tone, $background-alpha);
+  color: rgba($tone, $text-alpha);
+  font-size: $tag-badge-font-size;
+  font-weight: 600;
+  letter-spacing: $tag-badge-letter-spacing;
+  line-height: 1;
+  vertical-align: middle;
+}
+
+@mixin title-accent($tone, $border-alpha: 0.3) {
+  padding-left: 0.55em;
+  border-left: 0.14em solid rgba($tone, $border-alpha);
+}
+
+@mixin aside-block($tone, $background-alpha: 0.04, $border-alpha: 0.3) {
+  margin: 1rem 0 0;
+  padding: 0.65rem 0.9rem;
+  border-left: 0.22rem solid rgba($tone, $border-alpha);
+  background: rgba($tone, $background-alpha);
+  font-size: 0.84em;
+  color: rgba(#000, 0.78);
+}
+
+@mixin centered-title-slide {
+  text-align: center;
+
+  .title,
+  .subtitle,
+  .quarto-title-authors,
+  .quarto-title-affiliation,
+  .date {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+/*-- scss:rules --*/
+
+.reveal .slides section.slide:not(.title-slide) {
+  > h1,
+  > h2 {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0;
+  }
+}
+
+.reveal .slides section.quarto-title-block.title-main,
+.reveal .slides section#title-slide.title-main {
+  @include centered-title-slide;
+}
+
+.reveal .slides section.quarto-title-block.title-main,
+.reveal .slides section#title-slide.title-main {
+  .title {
+    display: block;
+    max-width: 14em;
+    font-size: 1.6em;
+    line-height: 1.22;
+    margin-bottom: 0.45em;
+  }
+
+  .title br {
+    display: block;
+    content: "";
+  }
+
+  .subtitle {
+    max-width: 24em;
+    font-size: 0.58em;
+    line-height: 1.4;
+    color: rgba($tone-main, 0.82);
+    margin-bottom: 1.1em;
+  }
+
+  .quarto-title-author,
+  .date {
+    font-size: 0.62em;
+    line-height: 1.35;
+    color: rgba(#000, 0.72);
+  }
+
+  .quarto-title-authors,
+  .quarto-title-author {
+    margin-bottom: 0.35em;
+  }
+
+  .quarto-title-author {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.2em;
+  }
+
+  .quarto-title-author-name,
+  .quarto-title-affiliation {
+    font-size: 1em;
+    line-height: inherit;
+    margin: 0;
+  }
+
+  .quarto-title-affiliation::before {
+    content: "(";
+  }
+
+  .quarto-title-affiliation::after {
+    content: ")";
+  }
+}
+
+.reveal img.inline-logo {
+  display: inline-block;
+  height: 0.95em;
+  width: auto;
+  margin: 0 0.14em;
+  vertical-align: -0.12em;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.reveal .slides section.material {
+  font-size: 0.72em;
+
+  > h1,
+  > h2 {
+    margin-bottom: 0.3em;
+    line-height: 1.15;
+  }
+
+  > p {
+    line-height: 1.34;
+  }
+}
+
+.reveal .slides section.main {
+  > h1::after,
+  > h2::after {
+    @include title-badge("MAIN", $tone-main);
+  }
+}
+
+.reveal .slides section.digression {
+  > h1::after,
+  > h2::after {
+    @include title-badge("余談", $tone-digression, 0.07, 0.2, 0.82);
+  }
+}
+
+.reveal .slides section.detail {
+  > h1::after,
+  > h2::after {
+    @include title-badge("技術詳細", $tone-detail, 0.09, 0.24, 0.9);
+  }
+}
+
+.reveal .slides section.cut-first {
+  > h1,
+  > h2 {
+    @include title-accent($tone-cut, 0.34);
+  }
+
+  > h1::after,
+  > h2::after {
+    @include title-badge("CUT", $tone-cut, 0.07, 0.24, 0.86);
+  }
+}
+
+.reveal .aside {
+  @include aside-block($tone-aside);
+}
+
+.reveal .aside.digression {
+  border-left-color: rgba($tone-digression, 0.34);
+  background: rgba($tone-digression, 0.05);
+}
+
+.reveal .aside.detail {
+  border-left-color: rgba($tone-detail, 0.34);
+  background: rgba($tone-detail, 0.05);
+}
+
+.reveal .paper-seed {
+  border-bottom: 1px dotted rgba($tone-paper-seed, 0.25);
+}

@@ -1,0 +1,111 @@
+context:
+  purpose: Semantic tag spec for generating a small Quarto revealjs theme.
+  authoring_model: qmd slide headings and fenced divs carry the classes styled by this file; the title slide may also receive a class via title-slide-attributes.
+  target_qmd: ./talk.qmd
+  output_scss: ./styles/theme-tags.scss
+  priorities:
+    - Keep qmd readable
+    - Make slide roles visible at a glance
+    - Avoid breaking revealjs behavior
+
+llm_instruction: |
+  Generate SCSS only for the Quarto revealjs theme file at output_scss.
+  Read target_qmd and this spec together, and style only the classes used there.
+  Include Quarto layer markers `/*-- scss:mixins --*/` and `/*-- scss:rules --*/`.
+  Write the file in this order: shared rules, title-slide rules if needed, slide-tag rules, block helper rules.
+  Reuse shared values where sensible, prefer heading pseudo-elements, borders, spacing, and nested block styling, and keep selectors local.
+  Keep title-slide rules local to the title slide, and do not let generic heading layout rules disturb it.
+  Block-level tags may be styled on the block class itself.
+  Preserve readability of both slides and source qmd, keep styling subtle and stable, and never interfere with revealjs visibility, transitions, or state classes.
+  Output SCSS only, with no prose or code fences.
+
+hard_constraints:
+  - Never set opacity on an entire slide section.
+  - Never use position: fixed on slide sections or slide titles.
+  - Never use absolute positioning unless strictly necessary for a small badge.
+  - Never override revealjs visibility logic for past, future, or present slides.
+  - Avoid z-index unless there is a clear local need.
+  - Prefer styling headings, pseudo-elements, borders, and nested blocks over styling the whole section.
+
+soft_preferences:
+  - Use heading suffix badges for slide-role tags.
+  - Make badges small and low-emphasis.
+  - Keep block annotations visually distinct but not dominant.
+  - Use one consistent visual language across tags.
+  - Prefer styles that survive HTML export and remain harmless in PPTX generation.
+
+class_model:
+  title_slide_tags:
+    title-main:
+      role: 発表のタイトルスライド
+      meaning: |
+        revealjs の title-slide-attributes で全体タイトルスライドに付与するクラス。
+      styling_intent:
+        - タイトルスライドを中央寄せのまま、安定して見せる。
+        - 通常スライド向けの共有見出しルールでタイトル配置を崩さない。
+
+  slide_level_tags:
+    material:
+      role: 素材・下書き用の内部スライド
+      meaning: |
+        発表準備用の素材、提出概要、メモ起点の文章などを置く内部向けスライド。
+      styling_intent:
+        - 目立つ可視スタイルやバッジは付けない。
+        - 長文でも一画面に収まりやすいよう、必要なら文字サイズや余白をやや圧縮する。
+        - source 上の整理用カテゴリとして使う。
+
+    main:
+      role: 本筋
+      meaning: |
+        このスライドは発表の主たる議論の流れに属する。
+      styling_intent:
+        - h1/h2 タイトルに小さなバッジを付ける。
+        - バッジは中立的で構造ラベルらしく見せる。
+      preferred_label: MAIN
+
+    digression:
+      role: 余談
+      meaning: |
+        このスライドは余談や脇道であり、関連はあるが本筋ではない。
+      styling_intent:
+        - h1/h2 タイトルに小さなバッジを付ける。
+        - main より少し柔らかい印象にする。
+      preferred_label: 余談
+
+    detail:
+      role: 技術詳細
+      meaning: |
+        このスライドは実装詳細、方法上の但し書き、または専門寄りの補足を含む。
+      styling_intent:
+        - h1/h2 タイトルに小さなバッジを付ける。
+        - main や digression と区別できるが、強すぎない見た目にする。
+      preferred_label: 技術詳細
+
+    cut-first:
+      role: 編集上の優先削除候補
+      meaning: |
+        このスライドは時間が足りないときに最初に削る候補である。
+      styling_intent:
+        - スライド全体を暗くしない。
+        - 控えめなバッジ、ボーダー、見出し装飾など局所的な印で編集状態を示す。
+        - 発表者には気づけるが、聴衆にはうるさくない程度に留める。
+      preferred_label: CUT
+
+  block_level_tags:
+    aside:
+      role: 埋め込みの余談ブロック
+      meaning: |
+        スライド内に置く、見えるが優先度は低めの補足ブロック。
+      styling_intent:
+        - 本文から少し間隔を空ける。
+        - 控えめな左ボーダーなどで区切りを示す。
+        - 可読性を損なわない範囲で、文字サイズや色で少しだけ抑える。
+
+    paper-seed:
+      role: 論文化のための作業マーカー
+      meaning: |
+        後で論文本文へ展開する可能性がある材料。
+      styling_intent:
+        - 基本的には目立つ見た目をほとんど必要としない。
+        - もしスタイルを付けても、ごく控えめにする。
+        - 削除候補や弱い情報に見える表現は避ける。

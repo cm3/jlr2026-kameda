@@ -1,0 +1,197 @@
+---
+title: "論文に基づく歴史学知識資源の<br>公開に向けた<br>データセット記述の精緻化"
+pagetitle: "論文に基づく歴史学知識資源の公開に向けたデータセット記述の精緻化"
+subtitle: >-
+  NLP2026 併設ワークショップ JLR2026<br>「日本語言語資源の構築と利用性の向上」
+author: "亀田 尭宙"
+institute: "人間文化研究機構"
+date:
+  value: 2026-03-13
+  format: "YYYY年M月D日"
+lang: ja
+format:
+  revealjs:
+    slide-number: true
+    strip-comments: true
+    incremental: false
+    chalkboard: false
+    preview-links: auto
+    center-title-slide: true
+    title-slide-attributes:
+      class: title-main
+    theme:
+      - default
+      - styles/theme-tags.scss
+  pptx:
+    incremental: false
+execute:
+  echo: false
+---
+
+<!--
+source_registry:
+  sections:
+    nihu_about:
+      title: 人間文化研究機構について
+      assets:
+        nihu_outline_chart:
+          kind: image
+          source_url: https://www.nihu.jp/files/site/img/mid4/outline_r6-1.jpg
+          retrieved_on: 2026-03-08
+          local_path: assets/images/nihu-outline-r6-1.jpg
+        rekihaku_logo:
+          kind: image
+          source_url: https://www.rekihaku.ac.jp/assets/images/common/logo.svg
+          retrieved_on: 2026-03-08
+          local_path: assets/images/rekihaku-logo.svg
+    target_journals:
+      title: 対象にした論文誌
+      local_refs:
+        nihonshi_kenkyu_2026_02:
+          ref_dir: ../ref/nihonshi-kenkyu-2026-02
+          source_images:
+            - ../ref/nihonshi-kenkyu-2026-02/IMG_2105.webp
+            - ../ref/nihonshi-kenkyu-2026-02/IMG_2106.webp
+          ocr_outputs:
+            - ../tools/ndlocr-output/smoke-2105/IMG_2105.txt
+            - ../tools/ndlocr-output/2106/IMG_2106.txt
+          cleaned_transcript: ../ref/nihonshi-kenkyu-2026-02/nihonshi-kenkyu-kaizaisei-message.md
+      references:
+        nihonshi_kenkyu:
+          formal_title: 日本史研究
+          publisher: 日本史研究会
+          page_url: https://www.nihonshiken.jp/%E6%97%A5%E6%9C%AC%E5%8F%B2%E7%A0%94%E7%A9%B6762%E5%8F%B7%EF%BC%882026%E5%B9%B42%E6%9C%88%EF%BC%89/
+          checked_on: 2026-03-08
+        shigaku_zasshi:
+          formal_title: 史学雑誌
+          publisher: 公益財団法人史学会
+          page_url: https://www.shigakukai.or.jp/journal/
+          checked_on: 2026-03-08
+        rekihaku_kenkyu_hokoku:
+          formal_title: 国立歴史民俗博物館研究報告
+          publisher: 国立歴史民俗博物館
+          page_url: https://www.rekihaku.ac.jp/publication/requirement/
+          checked_on: 2026-03-08
+-->
+
+## 発表概要 {.material .general}
+
+人文学のデータ公開を促進する立場にいる著者が、とりわけ歴史学の「読み解き」に関わる知識資源を、論文を主な情報源として構築した際に直面した困難と対応策を報告する。オープンアクセス可能な論文が多くなく、また著作権がオープンになっていない現状では、論文本文をそのままデータセット化することは難しい。しかし、著作権が切れている史料に基づく事実（例：史料名・読み）は公開可能なはずである。そこで、見解が分かれる論点（例：校訂の著作物性）も含め、データセット側に根拠と立場を明示する実践を紹介する。さらに、PD資料に著作権表示を要求する等の“非著作権的要請”が著作権に押し付けられる一方、著作権以外の権利・配慮事項が軽視されがちな現状がある。これらをAI構築などに用いる利用者が適切に扱えるよう、`CONTRIBUTORS.md` や `NOTICE.md` 等に切り分け、引用や権利留保の導線を整備する。
+
+## 人間文化研究機構について {.general}
+
+:::: {.columns}
+::: {.column width="54%"}
+![](assets/images/nihu-outline-r6-1.jpg){fig-alt="人間文化研究機構の組織概要図" width="100%"}
+:::
+
+::: {.column width="46%"}
+本部に人文情報学（DH）の促進事業があり、私はそこに属してます。
+
+今日は、前職の
+<img src="assets/images/rekihaku-logo.svg" alt="国立歴史民俗博物館" class="inline-logo rekihaku-logo">
+に関わるテーマで「論文に基づく歴史学知識資源」を日本語言語資源の一つとして構築する際の課題と工夫について話したいと思います。
+:::
+::::
+
+## 対象にした論文誌 {.main .general}
+
+- [『日本史研究』](https://www.nihonshiken.jp/%E6%97%A5%E6%9C%AC%E5%8F%B2%E7%A0%94%E7%A9%B6762%E5%8F%B7%EF%BC%882026%E5%B9%B42%E6%9C%88%EF%BC%89/)
+  日本史研究会
+- [『史学雑誌』](https://www.shigakukai.or.jp/journal/)
+  公益財団法人史学会
+- [『国立歴史民俗博物館研究報告』](https://www.rekihaku.ac.jp/publication/requirement/)
+  国立歴史民俗博物館
+
+::: {.aside}
+[『日本史研究』2026年2月号](https://www.nihonshiken.jp/%E6%97%A5%E6%9C%AC%E5%8F%B2%E7%A0%94%E7%A9%B6762%E5%8F%B7%EF%BC%882026%E5%B9%B42%E6%9C%88%EF%BC%89/) では「会財政の現状について」が掲載され、二年連続の大幅な赤字への危機感が共有されています。私たちは、こうした状況も踏まえつつ、雑誌に対価を払いながらコーパスを作る方向で、まずはパイロット的な試行錯誤をしています。
+:::
+
+## 問題設定 {.main .specialist .paper-seed}
+
+- 話せば議論できるが、論文本文に落とすのが難しい。
+- そのため、まず発表の流れを作り、節立てを後から固定する。
+- このスライドが論文の序論候補になる。
+
+::: {.notes}
+PAPER:
+- 「問題設定」節の核。
+- 先行研究を 3 本くらい追加したい。
+- ここではまだ反論を入れすぎない。
+:::
+
+## 先行研究の見取り図 {.bridge .general .expand}
+
+:::: {.columns}
+::: {.column width="50%"}
+### A系
+
+- 資料整理を重視
+- 共有基盤を整える
+- 実装は比較的薄い
+:::
+
+::: {.column width="50%"}
+### B系
+
+- 理論整理を重視
+- 知識表現を詰める
+- 運用負荷が高い
+:::
+::::
+
+::: {.aside .detail}
+本発表はこの二つを対立ではなく、**編集粒度の違い**として読み直す。
+:::
+
+## 方法 {.detail .specialist .needs-figure}
+
+1. 議論をスライド単位で切り出す
+2. タグで役割と状態を持たせる
+3. 論文化の際に `paper-seed` / `expand` を優先的に回収する
+
+::: {.notes}
+- ここは後で図にしたい。
+- 例: 「会話 -> スライド -> 論文」の流れ図。
+:::
+
+## 例: タグ付きスライド {.evidence .general}
+
+`:::`を使うことで一部ブロックにタグをつけることもできます。
+
+::: {.aside .digression}
+余談をここに置く
+:::
+
+::: {.notes}
+発表者ノート
+:::
+
+## 技術的補足 {.detail .specialist}
+
+- revealjs ではタグを CSS に流せる
+- pptx では class 自体は見た目制御や構造補助には使えるが、HTML 的な意味は薄れる
+- したがって機械処理の正本は `.qmd` 側に置く
+
+::: {.notes}
+- 時間がなければこのスライドは削る。
+:::
+
+## まとめ {.main .general}
+
+- Quarto を薄く使えば、スライド起点で論文や可視化へ拡張しやすい
+- タグ運用は固定語彙に絞る
+- 本筋 / 余談 / notes / 論文化メモを分けると破綻しにくい
+
+::: {.notes}
+- 最後に「正本は qmd」と再確認する。
+:::
+
+# Appendix {.appendix}
+
+## 付録: タグ語彙 {.appendix .specialist}
+
+- 役割: `main`, `bridge`, `digression`, `detail`, `evidence`, `appendix`
+- 素材: `material`
+- 執筆: `paper-seed`, `expand`, `cut-first`, `unstable`, `needs-figure`, `needs-cite`
+- 深さ: `general`, `specialist`
