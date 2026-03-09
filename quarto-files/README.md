@@ -7,6 +7,11 @@
 
 の両方を出力する最小構成です。
 
+詳しい運用メモ:
+
+- `../docs/quarto-workflow.md`
+- `../docs/ndlocr-lite.md`
+
 ## 1. Quarto のインストール
 
 ### macOS (Homebrew)

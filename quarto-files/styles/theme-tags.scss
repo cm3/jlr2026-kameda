@@ -96,6 +96,20 @@ $tone-paper-seed: #6c7a62;
     margin-bottom: 1.1em;
   }
 
+  .title-license {
+    display: block;
+    max-width: 30em;
+    margin: 0.9em auto 0;
+    font-size: 0.72em;
+    line-height: 1.45;
+    color: rgba(#000, 0.68);
+  }
+
+  .title-license a {
+    color: inherit;
+    text-decoration-thickness: 0.06em;
+  }
+
   .quarto-title-author,
   .date {
     font-size: 0.62em;

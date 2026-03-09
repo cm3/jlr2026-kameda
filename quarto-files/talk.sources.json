@@ -1,0 +1,294 @@
+{
+  "schema_version": 0.1,
+  "target": {
+    "kind": "quarto",
+    "path": "talk.qmd",
+    "title": "論文に基づく歴史学知識資源の公開に向けたデータセット記述の精緻化",
+    "bibliography_file": "refs.bib",
+    "license_notice": {
+      "target_path": "talk.qmd",
+      "used_in": [
+        "title-slide"
+      ],
+      "scope": "Original slide text and original figures created by the author in this presentation.",
+      "license": {
+        "spdx": "CC-BY-4.0",
+        "name": "Creative Commons Attribution 4.0 International License",
+        "url": "https://creativecommons.org/licenses/by/4.0/"
+      },
+      "notice_text": "Original slide text and original figures by the author are licensed under CC BY 4.0. Third-party materials are excluded unless otherwise noted.",
+      "exclusions": [
+        "nihu_outline_chart",
+        "rekihaku_logo",
+        "nihu_community_chart",
+        "about-nihu"
+      ],
+      "note": "Keep the title-slide notice short; detailed exceptions are tracked here."
+    }
+  },
+  "items": {
+    "nihu_outline_chart": {
+      "source_url": "https://www.nihu.jp/files/site/img/mid4/outline_r6-1.jpg",
+      "retrieved_on": "2026-03-08",
+      "local_path": "assets/images/nihu-outline-r6-1.jpg",
+      "used_in": [
+        "nihu-about"
+      ],
+      "type": "image",
+      "note": "NIHU の6機関＋本部の紹介",
+      "context_ref": "nihu_outline_page"
+    },
+    "rekihaku_logo": {
+      "source_url": "https://www.rekihaku.ac.jp/assets/images/common/logo.svg",
+      "retrieved_on": "2026-03-08",
+      "local_path": "assets/images/rekihaku-logo.svg",
+      "used_in": [
+        "nihu-about"
+      ],
+      "type": "image",
+      "note": "国立歴史民俗博物館のロゴ",
+      "context_ref": "rekihaku_home_page"
+    },
+    "nihu_community_chart": {
+      "source_url": "https://www.nihu.jp/files/site/img/mid4/community2.png",
+      "retrieved_on": "2026-03-08",
+      "local_path": "assets/images/community2.png",
+      "width": 650,
+      "height": 317,
+      "used_in": [
+        "nihu-about-cont"
+      ],
+      "type": "image",
+      "context_ref": "nihu_corporation_page",
+      "note": "第一義に大学、また、企業なども対象として、共同研究や共同利用をする立場であるということ。"
+    },
+    "about-nihu": {
+      "text": "大学共同利用機関は「研究者コミュニティによって運営される研究機関」であり、各大学の枠を越え、全国の大学等の研究者に共同利用・共同研究の場を提供する中核拠点、国際的な頭脳循環のハブ、ならびに異分野融合・新分野創成を推進する役割を果たすとともに、各機関の特性を踏まえた機能強化に努めています。\n\nまた、個々の大学では維持することが難しい大規模な実験・観測施設、及びデータベースや研究資料等を整備して、大学等の研究者がこれらを利用し、効果的に先端的な共同研究ができるようにしています。",
+      "note": "大学共同利用機関についての説明。特に後者の「データベースや研究資料等を整備」がミッションであることの典拠。",
+      "used_in": [
+        "nihu-about-cont"
+      ],
+      "type": "quote",
+      "source_ref": "nihu_corporation_page"
+    },
+    "matsuura_goethe_0211": {
+      "text": "どの生成AIがどの楽曲を学習しているのかは、正直、わからない。学習素材は全部隠されちゃっていて、生成された結果しか出てこないから。\n\n僕たちも、（権利を持っている）エイベックスの楽曲を全部学習させるということをやってみたことがある。古い楽曲でセールスが動かなくなっているものもあるのだから、それが動くとなれば、作曲家もOKしてくれるのではないかと考え、1つの楽曲のクレジットに10数名の作曲家が並ぶようなものができるのではないかと想定して。\n\nでも、エイベックスの楽曲だけを学習した生成AIよりも、何でも学習させているグレーな生成AIの方が、いい楽曲ができるんだよね。権利関係をきちんと守って学習している生成AIもあるけど、これだと全然いい楽曲ができない。一方、勝手にどんどん学習しちゃっているじゃないかという怪しい生成AIを使うと、めちゃめちゃいい楽曲ができる。\n\n学習している楽曲の権利者に対して、収益配分をきちんとすれば問題ないのかもしれないけど、いろいろな楽曲の要素がぐちゃぐちゃに混ざっているから分配するのも簡単ではない。\n\nでも、生成AIがなくなることは絶対にない。今あるサービスは違法だとされて消えてしまうかもしれないけど、合意されたルールの元、学習を進めて、配分もきちんと行うという生成AIサービスが出てくるのは間違いないと思う。作曲家も、これまではリスナーに好まれるように作曲をしてきたけど、これからはAIに学習されやすいように作曲をしていくことになるかもしれない。今はまだ何もわからないけど、だから面白い。",
+      "note": "AIの仕組みの理解には誤り、もしくは危ないところがあるが、違法サービスへの考え、利益が分配されるべきという考え、グレーなAIとホワイトなAIの性能についての一実験の結果報告について意義がある。分配についてのナイーブなモデルは、最近傍数個に対して報酬を与えるなど、事後的な計算で合意されうる可能性があるので、あまり本質的な批判にはならない。",
+      "used_in": [],
+      "type": "quote",
+      "source_ref": "yahoo_goethe_avex_ai_page"
+    },
+    "researchmap_robot_txt": {
+      "text": "@HiromitsuTakagi\nぐぬぬ、せっかく手間かけてresearchmapにアップロードし終えたのに、生成AIから閲覧できないようですね。もう今や生成AIに読まれてナンボだというのに！ / \nうわー何これ？ 全部ブロックしてるの？自滅行為やん。アップロードした作業が水の泡。今どきAIに読まれないなんて！researchmapに置くんじゃなかったよ😢。",
+      "note": "ChatGPT はちゃんと robots.txt を読むので researchmap の個別ページを読みにいけないという話",
+      "used_in": [],
+      "type": "quote",
+      "source_ref": "hiromitsu_takagi_x_2026675034086142260"
+    },
+    "nihu_corporation_page": {
+      "type": "webpage",
+      "source_url": "https://www.nihu.jp/ja/about/corporation.html",
+      "accessed_on": "2026-03-08",
+      "title": "大学共同利用機関法人とは | 大学共同利用機関法人 人間文化研究機構",
+      "used_in": []
+    },
+    "yahoo_goethe_avex_ai_page": {
+      "type": "webpage",
+      "source_url": "https://news.yahoo.co.jp/articles/85007da51764cadb76b5ba994974bf7dbb7b7654",
+      "accessed_on": "2026-03-09",
+      "title": "エイベックス松浦勝人「勝手に学習しちゃっている怪しい生成AIほど、めちゃめちゃいい楽曲を作る」（GOETHE） - Yahoo!ニュース",
+      "web_archive": {
+        "service": "wayback",
+        "status": "available",
+        "checked_on": "2026-03-09",
+        "snapshot_url": "https://web.archive.org/web/20260309021422/https://news.yahoo.co.jp/articles/85007da51764cadb76b5ba994974bf7dbb7b7654",
+        "timestamp": "20260309021422"
+      },
+      "used_in": []
+    },
+    "hiromitsu_takagi_x_2026675034086142260": {
+      "type": "webpage",
+      "source_url": "https://x.com/HiromitsuTakagi/status/2026675034086142260",
+      "accessed_on": "2026-03-09",
+      "title": "(21) Hiromitsu Takagi on X: \"うわー何これ？ 全部ブロックしてるの？自滅行為やん。アップロードした作業が水の泡。今どきAIに読まれないなんて！researchmapに置くんじゃなかったよ😢。 https://t.co/d0tBk35KJa\" / X",
+      "web_archive": {
+        "service": "archive.md",
+        "status": "available",
+        "checked_on": "2026-03-09",
+        "snapshot_url": "https://archive.md/x4kba",
+        "method": "manual"
+      },
+      "used_in": []
+    },
+    "jedworkshop.github.io_jlr2026": {
+      "source_url": "https://jedworkshop.github.io/JLR2026/",
+      "accessed_on": "2026-03-08",
+      "title": "日本語言語資源の構築と利用性の向上 (JLR2026) | NLP2026 Workshop on Japanese Language Resources",
+      "content_type": "text/html; charset=utf-8",
+      "http_headers": {
+        "etag": "\"69a0ce62-415f\"",
+        "last_modified": "Thu, 26 Feb 2026 22:51:14 GMT"
+      },
+      "used_in": [],
+      "type": "webpage"
+    },
+    "nihonshi_kenkyu_page": {
+      "source_url": "https://www.nihonshiken.jp/%E6%97%A5%E6%9C%AC%E5%8F%B2%E7%A0%94%E7%A9%B6762%E5%8F%B7%EF%BC%882026%E5%B9%B42%E6%9C%88%EF%BC%89/",
+      "accessed_on": "2026-03-08",
+      "title": "日本史研究",
+      "note": "publisher: 日本史研究会",
+      "used_in": [
+        "target-journals"
+      ],
+      "type": "webpage"
+    },
+    "shigakukai_journal_page": {
+      "source_url": "https://www.shigakukai.or.jp/journal/",
+      "accessed_on": "2026-03-08",
+      "title": "史学雑誌",
+      "note": "publisher: 公益財団法人史学会",
+      "used_in": [
+        "target-journals"
+      ],
+      "type": "webpage"
+    },
+    "rekihaku_kenkyu_hokoku_page": {
+      "source_url": "https://www.rekihaku.ac.jp/publication/requirement/",
+      "accessed_on": "2026-03-08",
+      "title": "国立歴史民俗博物館研究報告",
+      "note": "publisher: 国立歴史民俗博物館",
+      "used_in": [
+        "target-journals"
+      ],
+      "type": "webpage"
+    },
+    "inan2023llamaguard": {
+      "type": "bibliography_entry",
+      "entry_type": "misc",
+      "title": "Llama Guard: LLM-based Input-Output Safeguard for Human-AI Conversations",
+      "author": "Inan, Hakan and Upasani, Kartikeya and Chi, Jianfeng and Rungta, Rashi and Iyer, Krithika and Mao, Yuning and Tontchev, Michael and Hu, Qing and Fuller, Brian and Testuggine, Davide and Khabsa, Madian",
+      "year": "2023",
+      "month": "dec",
+      "note": "Metadata inferred from local PDF first page; verify before publication.",
+      "file": "../ref/408725049_3688557441468029_8103913771964668529_n.pdf"
+    },
+    "niki2026kaizaisei": {
+      "type": "bibliography_entry",
+      "entry_type": "article",
+      "title": "日本史研究会会員のみなさんへ―会財政の現状について―",
+      "author": "仁木 宏",
+      "journal": "日本史研究",
+      "number": "762",
+      "pages": "1--2",
+      "year": "2026",
+      "month": "feb",
+      "file": "../ref/nihonshi-kenkyu-2026-02",
+      "note": "Local source at ../ref/nihonshi-kenkyu-2026-02 is scans plus OCR-derived transcript, not a publisher PDF. Metadata checked against the issue page on 2026-03-08.",
+      "source_url": "https://www.nihonshiken.jp/%E6%97%A5%E6%9C%AC%E5%8F%B2%E7%A0%94%E7%A9%B6762%E5%8F%B7%EF%BC%882026%E5%B9%B42%E6%9C%88%EF%BC%89/",
+      "accessed_on": "2026-03-08",
+      "used_in": [
+        "target-journals"
+      ]
+    },
+    "romanou2024includeevaluatingmultilinguallanguage": {
+      "type": "bibliography_entry",
+      "entry_type": "misc",
+      "title": "INCLUDE: Evaluating Multilingual Language Understanding with Regional Knowledge",
+      "author": "Angelika Romanou and Negar Foroutan and Anna Sotnikova and Zeming Chen and Sree Harsha Nelaturu and Shivalika Singh and Rishabh Maheshwary and Micol Altomare and Mohamed A. Haggag and Snegha A and Alfonso Amayuelas and Azril Hafizi Amirudin and Viraat Aryabumi and Danylo Boiko and Michael Chang and Jenny Chim and Gal Cohen and Aditya Kumar Dalmia and Abraham Diress and Sharad Duwal and Daniil Dzenhaliou and Daniel Fernando Erazo Florez and Fabian Farestam and Joseph Marvin Imperial and Shayekh Bin Islam and Perttu Isotalo and Maral Jabbarishiviari and Börje F. Karlsson and Eldar Khalilov and Christopher Klamm and Fajri Koto and Dominik Krzemiński and Gabriel Adriano de Melo and Syrielle Montariol and Yiyang Nan and Joel Niklaus and Jekaterina Novikova and Johan Samir Obando Ceron and Debjit Paul and Esther Ploeger and Jebish Purbey and Swati Rajwal and Selvan Sunitha Ravi and Sara Rydell and Roshan Santhosh and Drishti Sharma and Marjana Prifti Skenduli and Arshia Soltani Moakhar and Bardia Soltani Moakhar and Ran Tamir and Ayush Kumar Tarun and Azmine Toushik Wasi and Thenuka Ovin Weerasinghe and Serhan Yilmaz and Mike Zhang and Imanol Schlag and Marzieh Fadaee and Sara Hooker and Antoine Bosselut",
+      "year": "2024",
+      "eprint": "2411.19799",
+      "archiveprefix": "arXiv",
+      "primaryclass": "cs.CL",
+      "source_url": "https://arxiv.org/abs/2411.19799"
+    },
+    "include-language-availability": {
+      "type": "quote",
+      "text": "Language availability. Languages are typically characterized as a high, medium, or low resource based on reported language availability (Joshi et al., 2020), i.e., the amount of data in a language that is available online. Interestingly, the language availability of documents used for training models (Penedo et al., 2024; Xue, 2020; Conneau et al., 2020; Computer, 2023; Üstün et al., 2024; Singh et al., 2024) differs drastically from the language distribution of non-English LLM benchmarks, with the latter being more scarce. Inspired by this discrepancy, we include 44 languages in our INCLUDE benchmark. In Figure 1, we characterize the included languages based on their reported availability in the mC4 corpus (Xue, 2020), and in Table 8 show further detailed metadata for each language.",
+      "source_ref": "romanou2024includeevaluatingmultilinguallanguage",
+      "note": "日本語の言語資源はむしろ多い方（high / midium / low のうち high とされている）。でも、ベンチマークは足りてない。特に文化とかの側面に入り込んだものは。",
+      "locator": "2 PRELIMINARIES: LANGUAGE & KNOWLEDGE",
+      "used_in": [
+        "why-new-layer"
+      ]
+    },
+    "nihu_outline_page": {
+      "type": "webpage",
+      "source_url": "https://www.nihu.jp/ja/about/outline.html",
+      "accessed_on": "2026-03-09",
+      "title": "人間文化研究機構とは | 大学共同利用機関法人 人間文化研究機構",
+      "used_in": []
+    },
+    "rekihaku_home_page": {
+      "type": "webpage",
+      "source_url": "https://www.rekihaku.ac.jp/",
+      "accessed_on": "2026-03-09",
+      "title": "大学共同利用機関法人 人間文化研究機構 | 国立歴史民俗博物館",
+      "used_in": []
+    },
+    "clrd.ninjal.ac.jp": {
+      "type": "webpage",
+      "source_url": "https://clrd.ninjal.ac.jp/",
+      "accessed_on": "2026-03-10",
+      "title": "国語研コーパスポータル",
+      "content_type": "text/html",
+      "note": "国語研はコーパスをたくさん提供していて自然言語処理学会の方にもよく利用されているはず",
+      "used_in": [
+        "existing-initiatives"
+      ]
+    },
+    "current.ndl.go.jp_257542": {
+      "type": "webpage",
+      "source_url": "https://current.ndl.go.jp/car/257542",
+      "accessed_on": "2026-03-10",
+      "title": "国文学研究資料館（国文研）と情報・システム研究機構（ROIS）、「大規模言語モデルの開発に関する覚書」を締結 | カレントアウェアネス・ポータル",
+      "content_type": "text/html; charset=UTF-8",
+      "used_in": []
+    },
+    "nijl-rois": {
+      "type": "quote",
+      "text": "国文研では主に古典籍のテキストデータの提供等により、ROIS国立情報学研究所（NII）大規模言語モデル研究開発センター（LLMC）による大規模言語モデルの研究開発に協力する",
+      "source_ref": "current.ndl.go.jp_257542",
+      "note": "国文研も直接LLMの開発のためにデータセット提供をしている。特に歴史的典籍の画像データをテキストデータにして提供する予定。",
+      "used_in": [
+        "existing-initiatives"
+      ]
+    },
+    "github.com_honkoku-data": {
+      "type": "webpage",
+      "source_url": "https://github.com/yuta1984/honkoku-data",
+      "accessed_on": "2026-03-10",
+      "title": "GitHub - yuta1984/honkoku-data: 歴史資料の市民参加型翻刻プラットフォーム「みんなで翻刻」のテキストデータ置き場です。 / Transcription texts created on Minna de Honkoku (https://honkoku.org), a crowdsourced transcription platform for historical Japanese documents. · GitHub",
+      "content_type": "text/html; charset=utf-8",
+      "note": "歴博の橋本氏による「みんなで翻刻」プロジェクトによって通算10,800人強の人々により4,800万文字を越える翻刻をしたデータを公開している。CC BY-SA 4.0",
+      "http_headers": {
+        "etag": "W/\"2d9397c31c9f295899dc34357a211bdc\""
+      },
+      "used_in": [
+        "existing-initiatives"
+      ]
+    },
+    "github.com_ndl-minhon-ocrdataset": {
+      "type": "webpage",
+      "source_url": "https://github.com/ndl-lab/ndl-minhon-ocrdataset",
+      "accessed_on": "2026-03-10",
+      "title": "GitHub - ndl-lab/ndl-minhon-ocrdataset: NDL古典籍OCR学習用データセット（みんなで翻刻加工データ） · GitHub",
+      "content_type": "text/html; charset=utf-8",
+      "note": "「みんなで翻刻」のデータセットをNDLがOCR用に編集したもの。CC BY-SA 4.0",
+      "http_headers": {
+        "etag": "W/\"1bc2fd83df87049605e76217e0f2167d\""
+      },
+      "used_in": [
+        "existing-initiatives"
+      ]
+    },
+    "jlr2026-about": {
+      "type": "quote",
+      "text": "自然言語処理、特に昨今その中核をなす基盤モデル開発における各種タスクの訓練、評価、分析には、注釈付きコーパスなどの言語資源が必要不可欠である。 英語を中心に多くの言語資源が構築、公開されているが、日本語の言語資源は不足している。 この状況は、日本語の言語処理技術や基盤モデルの迅速な発展を阻害する要因となっている。\n\n本ワークショップでは、学習データや評価ベンチマーク、マルチモーダルデータセットなどの日本語言語資源の構築方法そのものに加えて、基盤モデルの構築方法、正確性・安全性等の評価、利用性を高めるためのライセンス設定など、言語資源の普及および応用を容易にするための取り組みについて集中的に議論する。 これによって、日本語言語資源の構築、公開の流れを加速し、研究・産業双方での応用を促進することを目指す。",
+      "source_ref": "jedworkshop.github.io_jlr2026",
+      "note": null,
+      "used_in": [
+        "this-project"
+      ]
+    }
+  }
+}

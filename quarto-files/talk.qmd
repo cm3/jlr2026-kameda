@@ -2,7 +2,7 @@
 title: "論文に基づく歴史学知識資源の<br>公開に向けた<br>データセット記述の精緻化"
 pagetitle: "論文に基づく歴史学知識資源の公開に向けたデータセット記述の精緻化"
 subtitle: >-
-  NLP2026 併設ワークショップ JLR2026<br>「日本語言語資源の構築と利用性の向上」
+  NLP2026 併設ワークショップ JLR2026<br>「日本語言語資源の構築と利用性の向上」<br><span class="title-license">Original slide text and original figures by the author are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Third-party materials are excluded unless otherwise noted.</span>
 author: "亀田 尭宙"
 institute: "人間文化研究機構"
 date:
@@ -18,6 +18,7 @@ format:
     preview-links: auto
     center-title-slide: true
     title-slide-attributes:
+      id: title-slide
       class: title-main
     theme:
       - default
@@ -26,59 +27,22 @@ format:
     incremental: false
 execute:
   echo: false
+bibliography: refs.bib
 ---
 
 <!--
 source_registry:
-  sections:
-    nihu_about:
-      title: 人間文化研究機構について
-      assets:
-        nihu_outline_chart:
-          kind: image
-          source_url: https://www.nihu.jp/files/site/img/mid4/outline_r6-1.jpg
-          retrieved_on: 2026-03-08
-          local_path: assets/images/nihu-outline-r6-1.jpg
-        rekihaku_logo:
-          kind: image
-          source_url: https://www.rekihaku.ac.jp/assets/images/common/logo.svg
-          retrieved_on: 2026-03-08
-          local_path: assets/images/rekihaku-logo.svg
-    target_journals:
-      title: 対象にした論文誌
-      local_refs:
-        nihonshi_kenkyu_2026_02:
-          ref_dir: ../ref/nihonshi-kenkyu-2026-02
-          source_images:
-            - ../ref/nihonshi-kenkyu-2026-02/IMG_2105.webp
-            - ../ref/nihonshi-kenkyu-2026-02/IMG_2106.webp
-          ocr_outputs:
-            - ../tools/ndlocr-output/smoke-2105/IMG_2105.txt
-            - ../tools/ndlocr-output/2106/IMG_2106.txt
-          cleaned_transcript: ../ref/nihonshi-kenkyu-2026-02/nihonshi-kenkyu-kaizaisei-message.md
-      references:
-        nihonshi_kenkyu:
-          formal_title: 日本史研究
-          publisher: 日本史研究会
-          page_url: https://www.nihonshiken.jp/%E6%97%A5%E6%9C%AC%E5%8F%B2%E7%A0%94%E7%A9%B6762%E5%8F%B7%EF%BC%882026%E5%B9%B42%E6%9C%88%EF%BC%89/
-          checked_on: 2026-03-08
-        shigaku_zasshi:
-          formal_title: 史学雑誌
-          publisher: 公益財団法人史学会
-          page_url: https://www.shigakukai.or.jp/journal/
-          checked_on: 2026-03-08
-        rekihaku_kenkyu_hokoku:
-          formal_title: 国立歴史民俗博物館研究報告
-          publisher: 国立歴史民俗博物館
-          page_url: https://www.rekihaku.ac.jp/publication/requirement/
-          checked_on: 2026-03-08
+  schema_version: 0.1
+  registry_file: talk.sources.json
+  bibliography_file: refs.bib
+  note: Detailed provenance, quote memos, and asset/link metadata are maintained in talk.sources.json.
 -->
 
 ## 発表概要 {.material .general}
 
 人文学のデータ公開を促進する立場にいる著者が、とりわけ歴史学の「読み解き」に関わる知識資源を、論文を主な情報源として構築した際に直面した困難と対応策を報告する。オープンアクセス可能な論文が多くなく、また著作権がオープンになっていない現状では、論文本文をそのままデータセット化することは難しい。しかし、著作権が切れている史料に基づく事実（例：史料名・読み）は公開可能なはずである。そこで、見解が分かれる論点（例：校訂の著作物性）も含め、データセット側に根拠と立場を明示する実践を紹介する。さらに、PD資料に著作権表示を要求する等の“非著作権的要請”が著作権に押し付けられる一方、著作権以外の権利・配慮事項が軽視されがちな現状がある。これらをAI構築などに用いる利用者が適切に扱えるよう、`CONTRIBUTORS.md` や `NOTICE.md` 等に切り分け、引用や権利留保の導線を整備する。
 
-## 人間文化研究機構について {.general}
+## 人間文化研究機構について {#nihu-about .general}
 
 :::: {.columns}
 ::: {.column width="54%"}
@@ -94,7 +58,54 @@ source_registry:
 :::
 ::::
 
-## 対象にした論文誌 {.main .general}
+## 人間文化研究機構について(cont.) {#nihu-about-cont .general}
+
+:::: {.columns}
+::: {.column width="54%"}
+![](assets/images/community2.png){fig-alt="人間文化研究機構の6つの機関と連携基盤を示した図" width="100%"}
+:::
+
+::: {.column width="46%"}
+これらの組織は第一義に大学、そして企業などもクライアントとして、「個々の大学では維持することが難しい大規模な実験・観測施設、及び<u>データベースや研究資料等</u>を整備して、大学等の研究者がこれらを利用し、効果的に先端的な共同研究ができるように」するのがミッションです。
+:::
+::::
+
+## すでにある取り組み {#existing-initiatives .general}
+
+- [国語研コーパスポータル](https://clrd.ninjal.ac.jp/)
+  を中心に、研究用コーパスを継続的に公開してきた蓄積がある。
+- 歴博の
+  [「みんなで翻刻」テキストデータ](https://github.com/yuta1984/honkoku-data)
+  と、それをもとにしたNDLの
+  [古典籍OCR学習用データセット](https://github.com/ndl-lab/ndl-minhon-ocrdataset)
+  のように、市民参加型の翻刻と機械学習用のデータ提供が接続している。
+- 国文研は国立情報学研究所大規模言語モデル研究開発センターに古典籍テキストデータの提供する協力を始めている。
+
+## 今回の取り組み {#this-project .main .general}
+
+- 歴史学の論文から史料言及を知識資源として切り出す。
+- 各エントリは `史料名 / 読み / 敷衍 / 注意点` と、論文への出典ポインタを持つ。
+- 論文本文そのものは配布せず、スタンドオフな記述として公開する。
+- JLR2026 の呼びかけ文で言う、構築・評価・ライセンス設計まで含めた「利用性の向上」に寄与する形を目指す。
+
+::: {.aside}
+3誌・1,343文書・約90万文規模の検索基盤は作成済み。今回はそこから一歩進めて、論文の表現を再配布せずに、史料言及とその扱い方を知識資源として出す。
+:::
+
+## なぜ論文に基づく知識資源が必要か {#why-new-layer .general}
+
+- 資料のデジタル化だけでは、それをどう読むべきかがわからない。
+- すでに論文の中では専門家によって同定・読み・異説整理がなされているので、それをデータ化したい。
+- 日本語は学習用資源がまったくないわけではないが、文化的・地域的知識に踏み込んだ評価資源はまだ薄い。
+
+### 論文のテキストデータがあればLLMがよしなにやってくれるのでは？
+
+- 出版社にお金を払って再配布も含めて使えるテキストデータを整備するのも検討中。
+- ただ、まずは少量でも質の高いデータで、文化的・地域的知識に関して何が有効な資源になるかを検証したい。
+- また、テキストが手に入っても、著者の権利への配慮や、利用者がその「読み」の正当性を出典まで遡って確認できる trace は別途必要になる。
+- そこで今回は、フルテキスト整備の代わりではなく、その先でも必要な `史料名 / 読み / 注意点 / 出典ポインタ` の層を先に設計する。
+
+## 対象にした論文誌 {#target-journals .main .general}
 
 - [『日本史研究』](https://www.nihonshiken.jp/%E6%97%A5%E6%9C%AC%E5%8F%B2%E7%A0%94%E7%A9%B6762%E5%8F%B7%EF%BC%882026%E5%B9%B42%E6%9C%88%EF%BC%89/)
   日本史研究会
@@ -105,19 +116,6 @@ source_registry:
 
 ::: {.aside}
 [『日本史研究』2026年2月号](https://www.nihonshiken.jp/%E6%97%A5%E6%9C%AC%E5%8F%B2%E7%A0%94%E7%A9%B6762%E5%8F%B7%EF%BC%882026%E5%B9%B42%E6%9C%88%EF%BC%89/) では「会財政の現状について」が掲載され、二年連続の大幅な赤字への危機感が共有されています。私たちは、こうした状況も踏まえつつ、雑誌に対価を払いながらコーパスを作る方向で、まずはパイロット的な試行錯誤をしています。
-:::
-
-## 問題設定 {.main .specialist .paper-seed}
-
-- 話せば議論できるが、論文本文に落とすのが難しい。
-- そのため、まず発表の流れを作り、節立てを後から固定する。
-- このスライドが論文の序論候補になる。
-
-::: {.notes}
-PAPER:
-- 「問題設定」節の核。
-- 先行研究を 3 本くらい追加したい。
-- ここではまだ反論を入れすぎない。
 :::
 
 ## 先行研究の見取り図 {.bridge .general .expand}
