@@ -59,6 +59,10 @@ $tone-paper-seed: #6c7a62;
 /*-- scss:rules --*/
 
 .reveal .slides section.slide:not(.title-slide) {
+  font-size: 0.94em;
+}
+
+.reveal .slides section.slide:not(.title-slide) {
   > h1,
   > h2 {
     display: flex;
@@ -157,6 +161,27 @@ $tone-paper-seed: #6c7a62;
   box-shadow: none;
 }
 
+.reveal .footer.footer-default {
+  width: auto;
+  right: 5.4rem;
+  bottom: 0.25rem;
+  text-align: right;
+}
+
+.reveal .footer-cc-badge {
+  display: block;
+  max-height: 2rem;
+  width: auto;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.reveal .slide-number {
+  z-index: 3;
+}
+
 .reveal .slides section.material {
   font-size: 0.72em;
 
@@ -220,4 +245,111 @@ $tone-paper-seed: #6c7a62;
 
 .reveal .paper-seed {
   border-bottom: 1px dotted rgba($tone-paper-seed, 0.25);
+}
+
+.reveal .slides section.full-figure {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+  height: 100%;
+
+  > h1,
+  > h2 {
+    margin-bottom: 0.18em;
+    flex: 0 0 auto;
+  }
+
+  .fit-figure {
+    display: block;
+    flex: 1 1 auto;
+    min-height: 0;
+    max-width: 100%;
+    max-height: calc(100% - 4.2rem) !important;
+    width: auto;
+    height: auto;
+    margin: 0.25rem auto 0;
+    object-fit: contain;
+  }
+
+  > p,
+  .source-ref {
+    flex: 0 0 auto;
+    margin: 0.35rem 0 0;
+    font-size: 0.76em;
+  }
+
+  .source-ref {
+    text-align: right;
+  }
+
+  .source-ref p {
+    margin: 0;
+  }
+
+  .aside,
+  .note {
+    margin-top: 0.45rem;
+    font-size: 0.76em;
+  }
+}
+
+.reveal .slides section#references {
+  font-size: 0.68em;
+}
+
+.reveal .slides section#references > h2 {
+  margin-bottom: 0.28em;
+}
+
+.reveal .slides section#references #refs {
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+
+.reveal .slides section#references #refs.hanging-indent,
+.reveal .slides section#references .hanging-indent {
+  margin-left: 0;
+  text-indent: 0;
+}
+
+.reveal .slides section#references .csl-entry {
+  display: list-item;
+  list-style: disc;
+  margin: 0 0 0.28em 1.2em !important;
+  padding: 0;
+  text-indent: 0 !important;
+}
+
+.reveal .slides section#references .hanging-indent .csl-entry {
+  margin-left: 1.2em !important;
+  text-indent: 0 !important;
+}
+
+.reveal .slides section#references .csl-left-margin,
+.reveal .slides section#references .csl-right-inline {
+  float: none;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.reveal .slides section#pd-by {
+  font-size: 0.9em;
+}
+
+.reveal .slides section#pd-by blockquote,
+.reveal .slides section#pd-by ul,
+.reveal .slides section#pd-by p {
+  font-size: 0.96em;
+}
+
+.reveal .slides section#all-contributors {
+  font-size: 0.88em;
+}
+
+.reveal .slides section#all-contributors ul li {
+  margin-top: 0.22em;
+  margin-bottom: 0.1em;
 }

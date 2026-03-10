@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="ja"><head>
+<script src="talk_files/libs/clipboard/clipboard.min.js"></script>
+<script src="talk_files/libs/quarto-html/tabby.min.js"></script>
+<script src="talk_files/libs/quarto-html/popper.min.js"></script>
+<script src="talk_files/libs/quarto-html/tippy.umd.min.js"></script>
+<link href="talk_files/libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="talk_files/libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="talk_files/libs/quarto-html/quarto-syntax-highlighting-ed96de9b727972fe78a7b5d16c58bf87.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.8.27">
+
+  <meta name="author" content="亀田 尭宙">
+  <title>論文に基づく歴史学知識資源の公開に向けたデータセット記述の精緻化</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="talk_files/libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="talk_files/libs/revealjs/dist/reveal.css">
+  <style>
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+      margin-bottom: 0em;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+  <link rel="stylesheet" href="talk_files/libs/revealjs/dist/theme/quarto-05068155db9d65644ce3bb6a497f21a6.css">
+  <link href="talk_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="talk_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="talk_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="talk_files/libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" class="title-main center">
+  <h1 class="title">論文に基づく歴史学知識資源の<br>公開に向けた<br>データセット記述の精緻化</h1>
+  <p class="subtitle">NLP2026 併設ワークショップ JLR2026<br>「日本語言語資源の構築と利用性の向上」<br><span class="title-license">Original slide text and original figures by the author are licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Third-party materials are excluded unless otherwise noted.</span></p>
+
+<div class="quarto-title-authors">
+<div class="quarto-title-author">
+<div class="quarto-title-author-name">
+亀田 尭宙 
+</div>
+        <p class="quarto-title-affiliation">
+            人間文化研究機構
+          </p>
+    </div>
+</div>
+
+  <p class="date">2026年3月13日</p>
+</section>
+<section id="nihu-about" class="slide level2 general">
+<h2>人間文化研究機構について</h2>
+<div class="columns">
+<div class="column" style="width:54%;">
+<p><img data-src="assets/images/nihu-outline-r6-1.jpg" style="width:100.0%" alt="人間文化研究機構の組織概要図"></p>
+</div><div class="column" style="width:46%;">
+<p>本部に人文情報学（DH）の促進事業があり、私はそこに属してます。</p>
+<p>今日は、前職の <img src="assets/images/rekihaku-logo.svg" alt="国立歴史民俗博物館" class="inline-logo rekihaku-logo"> に関わるテーマで「論文に基づく歴史学知識資源」を日本語言語資源の一つとして構築する際の課題と工夫について話したいと思います。</p>
+</div></div>
+</section>
+<section id="nihu-about-cont" class="slide level2 general">
+<h2>人間文化研究機構について(cont.)</h2>
+<div class="columns">
+<div class="column" style="width:54%;">
+<p><img data-src="assets/images/community2.png" style="width:100.0%" alt="人間文化研究機構の6つの機関と連携基盤を示した図"></p>
+</div><div class="column" style="width:46%;">
+<p>これらの組織は第一義に大学、そして企業などもクライアントとして、「個々の大学では維持することが難しい大規模な実験・観測施設、及び<u>データベースや研究資料等</u>を整備して、大学等の研究者がこれらを利用し、効果的に先端的な共同研究ができるように」するのがミッションです。</p>
+</div></div>
+</section>
+<section id="existing-initiatives" class="slide level2 general">
+<h2>すでにある取り組み</h2>
+<ul>
+<li><a href="https://clrd.ninjal.ac.jp/">国語研コーパスポータル</a> を中心に、研究用コーパスを継続的に公開してきた蓄積がある。</li>
+<li>歴博の <a href="https://github.com/yuta1984/honkoku-data">「みんなで翻刻」テキストデータ</a> と、それをもとにしたNDLの <a href="https://github.com/ndl-lab/ndl-minhon-ocrdataset">古典籍OCR学習用データセット</a> のように、市民参加型の翻刻と機械学習用のデータ提供が接続している。</li>
+<li>国文研は国立情報学研究所大規模言語モデル研究開発センターに古典籍テキストデータの提供する協力を始めている。</li>
+</ul>
+</section>
+<section id="this-project" class="slide level2 general">
+<h2>今回の取り組み</h2>
+<ul>
+<li>歴史学の論文から史料言及を知識資源として切り出す。</li>
+<li>各エントリは <code>史料名 / 史料本文 / 読み（解釈）</code> と、論文への出典ポインタを持つ。</li>
+<li>論文本文そのものは配布せず、スタンドオフな記述として公開する。</li>
+<li>JLR2026 の呼びかけ文にある「利用性の向上」に寄与する形を目指す。</li>
+</ul>
+</section>
+<section id="example-image" class="slide level2 general full-figure">
+<h2>例: 論文中の該当箇所</h2>
+
+<img data-src="assets/images/nikkosan-engi.png" class="fit-figure r-stretch" alt="『新編会津風土記』と日光山縁起に関する論文中の該当箇所"><div class="source-ref">
+<p><span class="citation" data-cites="rekihaku_houkoku_264_14">(<a href="#/references" role="doc-biblioref" onclick="">小池 2025</a>)</span></p>
+</div>
+</section>
+<section id="example-record" class="slide level2 general">
+<h2>例: 抽出される中身</h2>
+<ul>
+<li>史料名: <code>日光山縁起</code></li>
+<li>本文:</li>
+</ul>
+<blockquote>
+<p>此沼ニ魚アリ、其形チ「ホヤ」ニ類シ口尖レリ、コレヲ安座魚ト云、 此沼ト沼沢村ノ沼ノミニ生シテ他ヨリ産スルコトナシ、コレヲ昔ノ 八蛇沼ノアトナリト云(5-18)</p>
+</blockquote>
+<ul>
+<li>読み: <code>日光山縁起と地域の自然が相呼応しながら伝えられていた</code> など</li>
+<li>出典ポインタ: 小池淳一「会津における歴史文化研究拠点の伝承と記録」[<span class="citation" data-cites="rekihaku_houkoku_264_14">小池 (<a href="#/references" role="doc-biblioref" onclick="">2025</a>)</span>)</li>
+</ul>
+</section>
+<section id="why-new-layer" class="slide level2 general">
+<h2>なぜ論文に基づく知識資源が必要か</h2>
+<ul>
+<li>資料のデジタル化だけでは、それをどう読むべきかがわからない。</li>
+<li>すでに論文の中では専門家によって同定・読み・異説整理がなされているので、それをデータ化したい。</li>
+<li>日本語は学習用資源が多い方ではあるが、文化的・地域的知識に踏み込んだ評価資源はまだ薄い<span class="citation" data-cites="romanou2024includeevaluatingmultilinguallanguage">(<a href="#/references" role="doc-biblioref" onclick="">Romanou ほか 2024</a>)</span>。</li>
+</ul>
+</section>
+<section id="論文のテキストデータがあればllmがよしなにやってくれるのでは" class="slide level2">
+<h2>論文のテキストデータがあればLLMがよしなにやってくれるのでは？</h2>
+<ul>
+<li>出版社にお金を払って再配布も含めて使えるテキストデータを整備するのも検討中。</li>
+<li>ただ、まずは少量でも質の高いデータで、文化的・地域的知識に関して何が有効な資源になるかを検証したい。</li>
+<li>また、テキストが手に入っても、著者の権利への配慮や、利用者がその「読み（解釈）」の正当性を出典まで遡って確認できることは別途必要になる。</li>
+<li>そこで今回は、フルテキスト整備の代わりではなく、その先でも必要な <code>史料名 / 読み（解釈） / 注意点 / 出典ポインタ</code> の層を先に設計する。</li>
+</ul>
+</section>
+<section id="target-journals" class="slide level2 general">
+<h2>対象にした論文誌</h2>
+<p>JSTで（エンバーゴ付き）オープンアクセスになっているものと、紀要。</p>
+<ul>
+<li><a href="https://www.nihonshiken.jp/%E6%97%A5%E6%9C%AC%E5%8F%B2%E7%A0%94%E7%A9%B6762%E5%8F%B7%EF%BC%882026%E5%B9%B42%E6%9C%88%EF%BC%89/">『日本史研究』</a> 日本史研究会</li>
+<li><a href="https://www.shigakukai.or.jp/journal/">『史学雑誌』</a> 公益財団法人史学会</li>
+<li><a href="https://www.rekihaku.ac.jp/publication/requirement/">『国立歴史民俗博物館研究報告』</a> 国立歴史民俗博物館</li>
+</ul>
+
+<aside><div>
+<p><a href="https://www.nihonshiken.jp/%E6%97%A5%E6%9C%AC%E5%8F%B2%E7%A0%94%E7%A9%B6762%E5%8F%B7%EF%BC%882026%E5%B9%B42%E6%9C%88%EF%BC%89/">『日本史研究』2026年2月号</a> では「会財政の現状について」が掲載され、二年連続の大幅な赤字への危機感が共有されています。私たちは、こうした状況も踏まえつつ、雑誌に対価を払いながらコーパスを作る方向で、まずはパイロット的な試行錯誤をしています。</p>
+</div></aside></section>
+<section id="non-open-journals" class="slide level2 general">
+<h2>オープンライセンスにならない雑誌</h2>
+<ul>
+<li>PDF 解析のツール GROBID の日本語論文適用を狙う先行研究でも、データセット公開を見据えて <code>CC BY</code> / <code>CC BY-SA</code> 論文だけを対象にしている <span class="citation" data-cites="kamoto2025japanesepdf">(<a href="#/references" role="doc-biblioref" onclick="">嘉本 ほか 2025</a>)</span>。つまり、オープンライセンスでない論文は、データセットとして再配布・共有する素材には一般にしにくい。</li>
+<li>ところが日本史分野では、自由な二次利用を積極的に啓蒙する必要はなく、ライセンス付与を急いで議論する必要もない、という認識が示されている <span class="citation" data-cites="jpcoar2026doilicensehearing">(<a href="#/references" role="doc-biblioref" onclick="">JPCOARコンテンツ流通促進作業部会 DOIチーム 2026</a>)</span>。本に再編することがあるような分野で、著者側にとってもメリットがあるはずなのに…？</li>
+</ul>
+</section>
+<section id="pd-by" class="slide level2 general">
+<h2>PD BY の問題</h2>
+<blockquote>
+<p>パブリックドメインである古文書の利用に出典の明記を求めることは、法的な根拠がないことから、利用の条件としてではなく、あくまで「お願い」として記載することも考えられます</p>
+</blockquote>
+<p><span class="citation" data-cites="dhrights2024guide">(<a href="#/references" role="doc-biblioref" onclick="">DH権利問題支援ツール検討会 2024</a>)</span></p>
+<ul>
+<li><code>CC BY-SA</code> の Wikipedia から作った、日本:JPYといった ISO3166 コードの csvデータ（著作権が無いと推定される）が CC BY で出されている、という事例が実際にある。「著作権が無いと推定」し上書きしてもそれが誤っている可能性があり、逆に「元のママ」CC BY にしてもPD BY 状況になる。</li>
+<li>contributions と著作権上の条件を分けて書き、あわせて判断根拠を残すのが理想。</li>
+</ul>
+</section>
+<section id="license-laundering" class="slide level2 general">
+<h2>来歴の重要性（1）</h2>
+<ul>
+<li>データロンダリング / ライセンスロンダリングは、出典や条件をぼかしたまま、より正当で緩いデータとして流通させる問題。</li>
+<li>実際にファインチューニング用データセット監査で、70%超のライセンス欠落、50%超のライセンス誤りで緩い条件に変えられていた例が多かった <span class="citation" data-cites="longpre2024audit">(<a href="#/references" role="doc-biblioref" onclick="">Longpre ほか 2024</a>)</span>。</li>
+<li>したがって、出典、作成者、ライセンス、派生関係を一緒に運ぶ来歴 (provenance) メタデータは、少なくともロンダリングに気づくための前提になる。</li>
+<li>ただし自己申告の来歴だけでは不十分で、署名付きで改ざん検知可能な来歴標準や検証基盤も必要になる <span class="citation" data-cites="c2pa2025spec">(<a href="#/references" role="doc-biblioref" onclick="">Coalition for Content Provenance and Authenticity 2025</a>)</span>。</li>
+</ul>
+</section>
+<section id="来歴の重要性2" class="slide level2">
+<h2>来歴の重要性（2）</h2>
+<ul>
+<li>そもそも学術的に、来歴が不明なデータは、そのままでは根拠として使いにくい。</li>
+<li>したがって来歴つきのデータ流通は、ライセンスロンダリング対策であると同時に、データの信頼性の確保、引用可能性や批判的検討可能性を支える研究基盤でもある。</li>
+<li>だから今回のデータセットでは、本文そのものよりも、出典ポインタ、抽出判断、関与者、注意点を分けて持たせたい。</li>
+</ul>
+</section>
+<section id="all-contributors" class="slide level2">
+<h2>All contributors</h2>
+<ul>
+<li><a href="https://allcontributors.org/">All Contributors</a> は、コード以外の貢献も含めて可視化し、<code>README</code> などに機械可読な形で並べるための取り組み。</li>
+<li>今回の文脈では、その発想をデータセット側に寄せて、著者・抽出者・校正者・画像提供者・権利確認者といった役割を <code>CONTRIBUTORS.md</code> に切り分けて記述したい。</li>
+<li>こうしておくと、著作権ライセンスだけに無理に責任や謝辞を押し込まずに、誰が何に関わったのかを示せる。</li>
+</ul>
+
+<img data-src="assets/images/allcontributors-table.avif" style="width:100.0%" alt="All Contributors の contributor category examples" class="r-stretch"></section>
+<section id="他の-well-known-files" class="slide level2">
+<h2>他の well-known files</h2>
+<ul>
+<li><code>NOTICE.md</code> 権利留保、再利用時の注意、出典表記のお願い、第三者資料の除外などをまとめる。</li>
+<li><code>ETHICS.md</code> 想定する利用、避けてほしい利用、データの限界、利用時の確認事項を分けて書く。<a href="https://deon.drivendata.org/examples/">Deon の examples</a> のような雛形が参考になる。</li>
+</ul>
+<p>→ <code>NOTICE.md</code>や<code>ETHICS.md</code>に書かれた項目を守った利用ができているかのチェックする際のプロンプトにも使える。</p>
+</section>
+<section id="まとめ" class="slide level2 general">
+<h2>まとめ</h2>
+<ul>
+<li>歴史学の論文をそのまま配るのではなく、<code>史料名 / 史料本文 / 読み（解釈）</code> と出典ポインタを切り出した知識資源として出す道がある。</li>
+<li>その際の課題は、オープンライセンスではない論文誌、<code>PD BY</code> のような実務上の混線、ライセンスロンダリングを防ぐための来歴管理である。</li>
+<li>だから、本文の再配布可否だけでなく、出典、判断根拠、関与者、利用上の注意を分けて持つ設計が必要になる。</li>
+<li><code>CONTRIBUTORS.md</code>、<code>NOTICE.md</code>、<code>ETHICS.md</code> なども含めて公開単位を設計することで、研究利用にもAI利用にも耐える資源に近づける。</li>
+</ul>
+</section>
+<section id="notice" class="slide level2 general">
+<h2>NOTICE</h2>
+<ul>
+<li>このスライド群のうち、著者が今回書いた本文と、今回自作した図表は <code>CC BY 4.0</code> で公開する。</li>
+<li>ただし、第三者由来の素材はその範囲に含めない。具体的には、人間文化研究機構の図、歴博のロゴ、論文の紙面画像、論文やガイドからの引用、All Contributors の説明画像などである。</li>
+<li>詳細は <a href="https://github.com/cm3/jlr2026-kameda">GitHub cm3/jlr2026-kameda</a> 参照。</li>
+</ul>
+</section>
+<section id="references" class="slide level2 appendix smaller scrollable">
+<h2>References</h2>
+
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-c2pa2025spec" class="csl-entry" role="listitem">
+Coalition for Content Provenance and Authenticity. 2025. <span>「<span>C2PA Specification</span> Version 2.2」</span>. <a href="https://spec.c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification.html">https://spec.c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification.html</a>.
+</div>
+<div id="ref-dhrights2024guide" class="csl-entry" role="listitem">
+DH権利問題支援ツール検討会. 2024. <span>「デジタル・ヒューマニティーズ（DH）研究に関する権利問題ガイド」</span>. NIHU DH 人間文化研究機構DH促進事業ウェブサイト. <a href="https://dh.nihu.jp/projects/right/post/kenri_001">https://dh.nihu.jp/projects/right/post/kenri_001</a>.
+</div>
+<div id="ref-jpcoar2026doilicensehearing" class="csl-entry" role="listitem">
+JPCOARコンテンツ流通促進作業部会 DOIチーム. 2026. <span>「DOI・ライセンスに関するヒアリング調査について（2022年度版）」</span>. JPCOARリポジトリ; オープンアクセスリポジトリ推進協会. <a href="https://doi.org/10.34477/0002000689">https://doi.org/10.34477/0002000689</a>.
+</div>
+<div id="ref-longpre2024audit" class="csl-entry" role="listitem">
+Longpre, Shayne, Robert Mahari, Angela Chen, Nitarshan Zhang, Carlos Muñoz Ferrandis, Manan Suri, Vasanth Potluri, ほか. 2024. <span>「A Large-Scale Audit of Dataset Licensing and Attribution in <span>AI</span>」</span>. <em>Nature Machine Intelligence</em> 6 (12): 1419–31. <a href="https://doi.org/10.1038/s42256-024-00878-8">https://doi.org/10.1038/s42256-024-00878-8</a>.
+</div>
+<div id="ref-romanou2024includeevaluatingmultilinguallanguage" class="csl-entry" role="listitem">
+Romanou, Angelika, Negar Foroutan, Anna Sotnikova, Zeming Chen, Sree Harsha Nelaturu, Shivalika Singh, Rishabh Maheshwary, ほか. 2024. <span>「INCLUDE: Evaluating Multilingual Language Understanding with Regional Knowledge」</span>. <a href="https://arxiv.org/abs/2411.19799">https://arxiv.org/abs/2411.19799</a>.
+</div>
+<div id="ref-kamoto2025japanesepdf" class="csl-entry" role="listitem">
+嘉本名晋, 梅澤悠河, 長尾浩良, と 桂井麻里衣. 2025. <span>「日本語論文に特化したPDF文書解析器の構築と性能評価」</span>. <em>言語処理学会第31回年次大会 発表論文集</em>. <a href="https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/A3-4.pdf">https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/A3-4.pdf</a>.
+</div>
+<div id="ref-rekihaku_houkoku_264_14" class="csl-entry" role="listitem">
+小池淳一. 2025. <span>「[論文] 会津における歴史文化研究拠点の伝承と記録 : 『新編会津風土記』の分析」</span>. <em>国立歴史民俗博物館研究報告</em>, no. 264 (2月): 35–60. <a href="https://doi.org/10.24619/0002000213">https://doi.org/10.24619/0002000213</a>.
+</div>
+</div>
+</section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+<p><img src="assets/images/ccby.png" alt="CC BY 4.0" class="footer-cc-badge"></p>
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="talk_files/libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="talk_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="talk_files/libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="talk_files/libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="talk_files/libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="talk_files/libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="talk_files/libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="talk_files/libs/revealjs/plugin/search/search.js"></script>
+  <script src="talk_files/libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="talk_files/libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': true,
+'previewLinksAuto': true,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: false,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'none',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'none',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1050,
+
+        height: 700,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 0.1,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "コピーしました");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "コピーしました");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp('/' + window.location.host + '/');
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+            }
+          }
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    
+
+</body></html>

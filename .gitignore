@@ -1,18 +1,12 @@
+# Ignore everything by default.
+*
 .DS_Store
-.envrc
-*.sidecar.json
 
-# Quarto render outputs
-quarto-files/talk.html
-quarto-files/talk.pptx
-quarto-files/talk_files/
-quarto-files/.quarto/
+# Keep git metadata and this ignore file itself.
+!.gitignore
 
-# OCR scratch files
-ref/**/.ocr/
-
-# Local tooling / generated dependencies
-tools/ndlocr-lite-src/
-tools/ndlocr-lite-site/
-tools/ndlocr-lite-venv/
-tools/ndlocr-output/
+# Keep the publication-facing files.
+!LICENSE
+!NOTICE.md
+!quarto-files/
+!quarto-files/**
