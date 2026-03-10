@@ -10,3 +10,7 @@
 !NOTICE.md
 !quarto-files/
 !quarto-files/**
+
+# Keep macOS metadata out even inside quarto-files.
+quarto-files/.DS_Store
+quarto-files/**/.DS_Store
