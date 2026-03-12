@@ -54,58 +54,12 @@ class_model:
         - 長文でも一画面に収まりやすいよう、必要なら文字サイズや余白をやや圧縮する。
         - source 上の整理用カテゴリとして使う。
 
-    main:
-      role: 本筋
-      meaning: |
-        このスライドは発表の主たる議論の流れに属する。
-      styling_intent:
-        - h1/h2 タイトルに小さなバッジを付ける。
-        - バッジは中立的で構造ラベルらしく見せる。
-      preferred_label: MAIN
-
-    digression:
-      role: 余談
-      meaning: |
-        このスライドは余談や脇道であり、関連はあるが本筋ではない。
-      styling_intent:
-        - h1/h2 タイトルに小さなバッジを付ける。
-        - main より少し柔らかい印象にする。
-      preferred_label: 余談
-
-    detail:
-      role: 技術詳細
-      meaning: |
-        このスライドは実装詳細、方法上の但し書き、または専門寄りの補足を含む。
-      styling_intent:
-        - h1/h2 タイトルに小さなバッジを付ける。
-        - main や digression と区別できるが、強すぎない見た目にする。
-      preferred_label: 技術詳細
-
-    cut-first:
-      role: 編集上の優先削除候補
-      meaning: |
-        このスライドは時間が足りないときに最初に削る候補である。
-      styling_intent:
-        - スライド全体を暗くしない。
-        - 控えめなバッジ、ボーダー、見出し装飾など局所的な印で編集状態を示す。
-        - 発表者には気づけるが、聴衆にはうるさくない程度に留める。
-      preferred_label: CUT
-
   block_level_tags:
-    aside:
-      role: 埋め込みの余談ブロック
+    footnote:
+      role: スライド内の補足ブロック
       meaning: |
         スライド内に置く、見えるが優先度は低めの補足ブロック。
       styling_intent:
         - 本文から少し間隔を空ける。
-        - 控えめな左ボーダーなどで区切りを示す。
+        - blockquote に近い控えめなボックスとして示す。
         - 可読性を損なわない範囲で、文字サイズや色で少しだけ抑える。
-
-    paper-seed:
-      role: 論文化のための作業マーカー
-      meaning: |
-        後で論文本文へ展開する可能性がある材料。
-      styling_intent:
-        - 基本的には目立つ見た目をほとんど必要としない。
-        - もしスタイルを付けても、ごく控えめにする。
-        - 削除候補や弱い情報に見える表現は避ける。

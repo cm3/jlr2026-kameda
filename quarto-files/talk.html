@@ -49,7 +49,7 @@
     div.csl-indent {
       margin-left: 2em;
     }  </style>
-  <link rel="stylesheet" href="talk_files/libs/revealjs/dist/theme/quarto-05068155db9d65644ce3bb6a497f21a6.css">
+  <link rel="stylesheet" href="talk_files/libs/revealjs/dist/theme/quarto-8828dc838f202a1ba8059decbbab81fc.css">
   <link href="talk_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="talk_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="talk_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -163,17 +163,17 @@
 
   <p class="date">2026年3月13日</p>
 </section>
-<section id="nihu-about" class="slide level2 general">
+<section id="nihu-about" class="slide level2">
 <h2>人間文化研究機構について</h2>
 <div class="columns">
 <div class="column" style="width:54%;">
 <p><img data-src="assets/images/nihu-outline-r6-1.jpg" style="width:100.0%" alt="人間文化研究機構の組織概要図"></p>
 </div><div class="column" style="width:46%;">
 <p>本部に人文情報学（DH）の促進事業があり、私はそこに属してます。</p>
-<p>今日は、前職の <img src="assets/images/rekihaku-logo.svg" alt="国立歴史民俗博物館" class="inline-logo rekihaku-logo"> に関わるテーマで「論文に基づく歴史学知識資源」を日本語言語資源の一つとして構築する際の課題と工夫について話したいと思います。</p>
+<p>今日は、前職の<span class="marker-underline">国立歴史民俗博物館</span>に関わるテーマで「論文に基づく歴史学知識資源」を日本語言語資源の一つとして構築する際の課題と工夫について話したいと思います。</p>
 </div></div>
 </section>
-<section id="nihu-about-cont" class="slide level2 general">
+<section id="nihu-about-cont" class="slide level2">
 <h2>人間文化研究機構について(cont.)</h2>
 <div class="columns">
 <div class="column" style="width:54%;">
@@ -182,7 +182,7 @@
 <p>これらの組織は第一義に大学、そして企業などもクライアントとして、「個々の大学では維持することが難しい大規模な実験・観測施設、及び<u>データベースや研究資料等</u>を整備して、大学等の研究者がこれらを利用し、効果的に先端的な共同研究ができるように」するのがミッションです。</p>
 </div></div>
 </section>
-<section id="existing-initiatives" class="slide level2 general">
+<section id="existing-initiatives" class="slide level2">
 <h2>すでにある取り組み</h2>
 <ul>
 <li><a href="https://clrd.ninjal.ac.jp/">国語研コーパスポータル</a> を中心に、研究用コーパスを継続的に公開してきた蓄積がある。</li>
@@ -190,23 +190,24 @@
 <li>国文研は国立情報学研究所大規模言語モデル研究開発センターに古典籍テキストデータの提供する協力を始めている。</li>
 </ul>
 </section>
-<section id="this-project" class="slide level2 general">
+<section id="this-project" class="slide level2">
 <h2>今回の取り組み</h2>
 <ul>
 <li>歴史学の論文から史料言及を知識資源として切り出す。</li>
 <li>各エントリは <code>史料名 / 史料本文 / 読み（解釈）</code> と、論文への出典ポインタを持つ。</li>
-<li>論文本文そのものは配布せず、スタンドオフな記述として公開する。</li>
+<li>論文本文全体は配布せず、スタンドオフな記述として公開する。</li>
 <li>JLR2026 の呼びかけ文にある「利用性の向上」に寄与する形を目指す。</li>
+<li>この取り組みは、科研費「<a href="https://kaken.nii.ac.jp/ja/grant/KAKENHI-PLANNED-25H01243/">歴史知識辞書（ナレッジベース）の構築</a>」の支援を受けています。</li>
 </ul>
 </section>
-<section id="example-image" class="slide level2 general full-figure">
+<section id="example-image" class="slide level2 full-figure">
 <h2>例: 論文中の該当箇所</h2>
 
 <img data-src="assets/images/nikkosan-engi.png" class="fit-figure r-stretch" alt="『新編会津風土記』と日光山縁起に関する論文中の該当箇所"><div class="source-ref">
 <p><span class="citation" data-cites="rekihaku_houkoku_264_14">(<a href="#/references" role="doc-biblioref" onclick="">小池 2025</a>)</span></p>
 </div>
 </section>
-<section id="example-record" class="slide level2 general">
+<section id="example-record" class="slide level2">
 <h2>例: 抽出される中身</h2>
 <ul>
 <li>史料名: <code>日光山縁起</code></li>
@@ -217,10 +218,10 @@
 </blockquote>
 <ul>
 <li>読み: <code>日光山縁起と地域の自然が相呼応しながら伝えられていた</code> など</li>
-<li>出典ポインタ: 小池淳一「会津における歴史文化研究拠点の伝承と記録」[<span class="citation" data-cites="rekihaku_houkoku_264_14">小池 (<a href="#/references" role="doc-biblioref" onclick="">2025</a>)</span>)</li>
+<li>出典ポインタ: 小池淳一「会津における歴史文化研究拠点の伝承と記録」<span class="citation" data-cites="rekihaku_houkoku_264_14">(<a href="#/references" role="doc-biblioref" onclick="">小池 2025</a>)</span></li>
 </ul>
 </section>
-<section id="why-new-layer" class="slide level2 general">
+<section id="why-new-layer" class="slide level2">
 <h2>なぜ論文に基づく知識資源が必要か</h2>
 <ul>
 <li>資料のデジタル化だけでは、それをどう読むべきかがわからない。</li>
@@ -237,7 +238,15 @@
 <li>そこで今回は、フルテキスト整備の代わりではなく、その先でも必要な <code>史料名 / 読み（解釈） / 注意点 / 出典ポインタ</code> の層を先に設計する。</li>
 </ul>
 </section>
-<section id="target-journals" class="slide level2 general">
+<section id="structured-layer" class="slide level2">
+<h2>全部を配らなくても公開できる層</h2>
+<ul>
+<li>既存の権利保有コンテンツと競合しない粒度で、構造化データを公開する先例がある。</li>
+<li>人文学オープンデータ共同利用センターの構築している地名辞書では、ジャパンナレッジ項目ID、地名、読み、緯度経度などを 1 レコードとするデータセットを公開し、詳細情報はジャパンナレッジ経由で『日本歴史地名大系』へ導くことで出版社と合意できている。</li>
+<li>今回も同様に、論文本文そのものではなく、<code>史料名 / 読み（解釈） / 出典ポインタ</code> の層をまず公開対象として、論文本体は（無料だが）別プラットフォームに誘導する形式になっている。</li>
+</ul>
+</section>
+<section id="target-journals" class="slide level2">
 <h2>対象にした論文誌</h2>
 <p>JSTで（エンバーゴ付き）オープンアクセスになっているものと、紀要。</p>
 <ul>
@@ -245,18 +254,18 @@
 <li><a href="https://www.shigakukai.or.jp/journal/">『史学雑誌』</a> 公益財団法人史学会</li>
 <li><a href="https://www.rekihaku.ac.jp/publication/requirement/">『国立歴史民俗博物館研究報告』</a> 国立歴史民俗博物館</li>
 </ul>
-
-<aside><div>
+<div class="footnote">
 <p><a href="https://www.nihonshiken.jp/%E6%97%A5%E6%9C%AC%E5%8F%B2%E7%A0%94%E7%A9%B6762%E5%8F%B7%EF%BC%882026%E5%B9%B42%E6%9C%88%EF%BC%89/">『日本史研究』2026年2月号</a> では「会財政の現状について」が掲載され、二年連続の大幅な赤字への危機感が共有されています。私たちは、こうした状況も踏まえつつ、雑誌に対価を払いながらコーパスを作る方向で、まずはパイロット的な試行錯誤をしています。</p>
-</div></aside></section>
-<section id="non-open-journals" class="slide level2 general">
+</div>
+</section>
+<section id="non-open-journals" class="slide level2">
 <h2>オープンライセンスにならない雑誌</h2>
 <ul>
 <li>PDF 解析のツール GROBID の日本語論文適用を狙う先行研究でも、データセット公開を見据えて <code>CC BY</code> / <code>CC BY-SA</code> 論文だけを対象にしている <span class="citation" data-cites="kamoto2025japanesepdf">(<a href="#/references" role="doc-biblioref" onclick="">嘉本 ほか 2025</a>)</span>。つまり、オープンライセンスでない論文は、データセットとして再配布・共有する素材には一般にしにくい。</li>
 <li>ところが日本史分野では、自由な二次利用を積極的に啓蒙する必要はなく、ライセンス付与を急いで議論する必要もない、という認識が示されている <span class="citation" data-cites="jpcoar2026doilicensehearing">(<a href="#/references" role="doc-biblioref" onclick="">JPCOARコンテンツ流通促進作業部会 DOIチーム 2026</a>)</span>。本に再編することがあるような分野で、著者側にとってもメリットがあるはずなのに…？</li>
 </ul>
 </section>
-<section id="pd-by" class="slide level2 general">
+<section id="pd-by" class="slide level2">
 <h2>PD BY の問題</h2>
 <blockquote>
 <p>パブリックドメインである古文書の利用に出典の明記を求めることは、法的な根拠がないことから、利用の条件としてではなく、あくまで「お願い」として記載することも考えられます</p>
@@ -267,32 +276,39 @@
 <li>contributions と著作権上の条件を分けて書き、あわせて判断根拠を残すのが理想。</li>
 </ul>
 </section>
-<section id="license-laundering" class="slide level2 general">
+<section id="license-laundering" class="slide level2">
 <h2>来歴の重要性（1）</h2>
 <ul>
 <li>データロンダリング / ライセンスロンダリングは、出典や条件をぼかしたまま、より正当で緩いデータとして流通させる問題。</li>
 <li>実際にファインチューニング用データセット監査で、70%超のライセンス欠落、50%超のライセンス誤りで緩い条件に変えられていた例が多かった <span class="citation" data-cites="longpre2024audit">(<a href="#/references" role="doc-biblioref" onclick="">Longpre ほか 2024</a>)</span>。</li>
-<li>したがって、出典、作成者、ライセンス、派生関係を一緒に運ぶ来歴 (provenance) メタデータは、少なくともロンダリングに気づくための前提になる。</li>
-<li>ただし自己申告の来歴だけでは不十分で、署名付きで改ざん検知可能な来歴標準や検証基盤も必要になる <span class="citation" data-cites="c2pa2025spec">(<a href="#/references" role="doc-biblioref" onclick="">Coalition for Content Provenance and Authenticity 2025</a>)</span>。</li>
+<li>したがって、出典、作成者、ライセンス、派生関係を一緒に運ぶ来歴 (provenance) メタデータは、少なくともロンダリングに気づくための前提になる。改ざん検知可能などの発展も <span class="citation" data-cites="c2pa2025spec">(<a href="#/references" role="doc-biblioref" onclick="">Coalition for Content Provenance and Authenticity 2025</a>)</span>。</li>
 </ul>
 </section>
-<section id="来歴の重要性2" class="slide level2">
+<section id="license-laundering-2" class="slide level2">
 <h2>来歴の重要性（2）</h2>
 <ul>
-<li>そもそも学術的に、来歴が不明なデータは、そのままでは根拠として使いにくい。</li>
+<li>そもそも学術的に、来歴が不明なデータは、そのままでは根拠として使いにくい（cf.&nbsp;校訂者を気にしたりする）。</li>
 <li>したがって来歴つきのデータ流通は、ライセンスロンダリング対策であると同時に、データの信頼性の確保、引用可能性や批判的検討可能性を支える研究基盤でもある。</li>
-<li>だから今回のデータセットでは、本文そのものよりも、出典ポインタ、抽出判断、関与者、注意点を分けて持たせたい。</li>
+<li>だから今回のデータセットでは、出典ポインタ、抽出判断、関与者の情報を持たせたい。</li>
 </ul>
+<div class="footnote">
+<p>校訂には基本的に著作権がないものの、ある場合も、著作隣接権があるとされる場合もある <span class="citation" data-cites="ishioka2009koutei">(<a href="#/references" role="doc-biblioref" onclick="">石岡 2009</a>)</span>。</p>
+</div>
 </section>
 <section id="all-contributors" class="slide level2">
 <h2>All contributors</h2>
 <ul>
-<li><a href="https://allcontributors.org/">All Contributors</a> は、コード以外の貢献も含めて可視化し、<code>README</code> などに機械可読な形で並べるための取り組み。</li>
-<li>今回の文脈では、その発想をデータセット側に寄せて、著者・抽出者・校正者・画像提供者・権利確認者といった役割を <code>CONTRIBUTORS.md</code> に切り分けて記述したい。</li>
+<li><a href="https://allcontributors.org/">All Contributors</a> は、<code>README</code> や <code>CONTRIBUTORS.md</code> にコード以外の貢献も含めて機械可読な形で並べるための取り組み。
+<ul>
+<li>プロジェクトへの参加を歓迎するための枠組みでもある。</li>
+</ul></li>
+<li>今回の文脈では、著者・抽出者・校正者・画像提供者・権利確認者といった役割を記述したい。</li>
 <li>こうしておくと、著作権ライセンスだけに無理に責任や謝辞を押し込まずに、誰が何に関わったのかを示せる。</li>
 </ul>
-
-<img data-src="assets/images/allcontributors-table.avif" style="width:100.0%" alt="All Contributors の contributor category examples" class="r-stretch"></section>
+<div class="footnote">
+<p>注: AI学習が著作権法30条の4の権利制限に入る限り、<code>CC BY</code> の <code>BY</code> 条件を履行する法的必要はない</p>
+</div>
+</section>
 <section id="他の-well-known-files" class="slide level2">
 <h2>他の well-known files</h2>
 <ul>
@@ -301,22 +317,28 @@
 </ul>
 <p>→ <code>NOTICE.md</code>や<code>ETHICS.md</code>に書かれた項目を守った利用ができているかのチェックする際のプロンプトにも使える。</p>
 </section>
-<section id="まとめ" class="slide level2 general">
+<section id="まとめ" class="slide level2">
 <h2>まとめ</h2>
 <ul>
-<li>歴史学の論文をそのまま配るのではなく、<code>史料名 / 史料本文 / 読み（解釈）</code> と出典ポインタを切り出した知識資源として出す道がある。</li>
-<li>その際の課題は、オープンライセンスではない論文誌、<code>PD BY</code> のような実務上の混線、ライセンスロンダリングを防ぐための来歴管理である。</li>
+<li>歴史学の論文そのままデータ化ではなく、<code>史料名 / 史料本文 / 読み（解釈）</code> と出典ポインタを切り出して出す。</li>
+<li>その際の課題は、オープンライセンスではない論文誌、<code>PD BY</code> のような実務上の混線、ライセンスロンダリングを防ぐための来歴管理。</li>
 <li>だから、本文の再配布可否だけでなく、出典、判断根拠、関与者、利用上の注意を分けて持つ設計が必要になる。</li>
 <li><code>CONTRIBUTORS.md</code>、<code>NOTICE.md</code>、<code>ETHICS.md</code> なども含めて公開単位を設計することで、研究利用にもAI利用にも耐える資源に近づける。</li>
+<li>人文系の研究者個人レベルでのデータ公開を加速したい。</li>
 </ul>
 </section>
-<section id="notice" class="slide level2 general">
-<h2>NOTICE</h2>
+<section id="license-slide" class="slide level2">
+<h2>LICENSE</h2>
+<div class="columns">
+<div class="column" style="width:35%;">
+<p><a rel="license" href="https://creativecommons.org/licenses/by/4.0/"> <img alt="Creative Commons BY 4.0" style="border-width:0; width:176px; max-width:none;" src="https://i.creativecommons.org/l/by/4.0/88x31.png"> </a></p>
+</div><div class="column" style="width:65%;">
 <ul>
 <li>このスライド群のうち、著者が今回書いた本文と、今回自作した図表は <code>CC BY 4.0</code> で公開する。</li>
-<li>ただし、第三者由来の素材はその範囲に含めない。具体的には、人間文化研究機構の図、歴博のロゴ、論文の紙面画像、論文やガイドからの引用、All Contributors の説明画像などである。</li>
-<li>詳細は <a href="https://github.com/cm3/jlr2026-kameda">GitHub cm3/jlr2026-kameda</a> 参照。</li>
+<li>ただし、第三者由来の素材はその範囲に含めない。具体的には、人間文化研究機構の図、論文の紙面画像、論文からの引用などである。</li>
+<li>詳細な除外対象は <a href="https://github.com/cm3/jlr2026-kameda/blob/main/NOTICE.md">NOTICE.md</a> にまとめてある。</li>
 </ul>
+</div></div>
 </section>
 <section id="references" class="slide level2 appendix smaller scrollable">
 <h2>References</h2>
@@ -343,12 +365,15 @@ Romanou, Angelika, Negar Foroutan, Anna Sotnikova, Zeming Chen, Sree Harsha Nela
 <div id="ref-rekihaku_houkoku_264_14" class="csl-entry" role="listitem">
 小池淳一. 2025. <span>「[論文] 会津における歴史文化研究拠点の伝承と記録 : 『新編会津風土記』の分析」</span>. <em>国立歴史民俗博物館研究報告</em>, no. 264 (2月): 35–60. <a href="https://doi.org/10.24619/0002000213">https://doi.org/10.24619/0002000213</a>.
 </div>
+<div id="ref-ishioka2009koutei" class="csl-entry" role="listitem">
+石岡克俊. 2009. <span>「「校訂」の著作権法における位置」</span>. KEO discussion paper 116. Keio Economic Observatory. <a href="https://doi.org/10.14991/004.00000116-0001">https://doi.org/10.14991/004.00000116-0001</a>.
+</div>
 </div>
 </section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">
-<p><img src="assets/images/ccby.png" alt="CC BY 4.0" class="footer-cc-badge"></p>
+
 </div>
 </div></div>
 

@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "target_path": "talk.qmd",
+  "nodes": [
+    {
+      "ref": "#nihu-about",
+      "label": "人間文化研究機構について",
+      "level": 2,
+      "parent_ref": null,
+      "kind": "heading",
+      "source_line": 47
+    },
+    {
+      "ref": "#nihu-about-cont",
+      "label": "人間文化研究機構について(cont.)",
+      "level": 2,
+      "parent_ref": null,
+      "kind": "heading",
+      "source_line": 61
+    },
+    {
+      "ref": "#existing-initiatives",
+      "label": "すでにある取り組み",
+      "level": 2,
+      "parent_ref": null,
+      "kind": "heading",
+      "source_line": 73
+    },
+    {
+      "ref": "#this-project",
+      "label": "今回の取り組み",
+      "level": 2,
+      "parent_ref": null,
+      "kind": "heading",
+      "source_line": 84
+    },
+    {
+      "ref": "#example-image",
+      "label": "例: 論文中の該当箇所",
+      "level": 2,
+      "parent_ref": null,
+      "kind": "heading",
+      "source_line": 92
+    },
+    {
+      "ref": "#example-record",
+      "label": "例: 抽出される中身",
+      "level": 2,
+      "parent_ref": null,
+      "kind": "heading",
+      "source_line": 100
+    },
+    {
+      "ref": "#why-new-layer",
+      "label": "なぜ論文に基づく知識資源が必要か",
+      "level": 2,
+      "parent_ref": null,
+      "kind": "heading",
+      "source_line": 112
+    },
+    {
+      "ref": "#structured-layer",
+      "label": "全部を配らなくても公開できる層",
+      "level": 2,
+      "parent_ref": null,
+      "kind": "heading",
+      "source_line": 125
+    },
+    {
+      "ref": "#target-journals",
+      "label": "対象にした論文誌",
+      "level": 2,
+      "parent_ref": null,
+      "kind": "heading",
+      "source_line": 131
+    },
+    {
+      "ref": "#non-open-journals",
+      "label": "オープンライセンスにならない雑誌",
+      "level": 2,
+      "parent_ref": null,
+      "kind": "heading",
+      "source_line": 146
+    },
+    {
+      "ref": "#pd-by",
+      "label": "PD BY の問題",
+      "level": 2,
+      "parent_ref": null,
+      "kind": "heading",
+      "source_line": 151
+    },
+    {
+      "ref": "#license-laundering",
+      "label": "来歴の重要性（1）",
+      "level": 2,
+      "parent_ref": null,
+      "kind": "heading",
+      "source_line": 160
+    },
+    {
+      "ref": "#license-laundering-2",
+      "label": "来歴の重要性（2）",
+      "level": 2,
+      "parent_ref": null,
+      "kind": "heading",
+      "source_line": 166
+    },
+    {
+      "ref": "#all-contributors",
+      "label": "All contributors",
+      "level": 2,
+      "parent_ref": null,
+      "kind": "heading",
+      "source_line": 176
+    },
+    {
+      "ref": "#license-slide",
+      "label": "LICENSE",
+      "level": 2,
+      "parent_ref": null,
+      "kind": "heading",
+      "source_line": 204
+    }
+  ]
+}

@@ -14,3 +14,7 @@
 # Keep macOS metadata out even inside quarto-files.
 quarto-files/.DS_Store
 quarto-files/**/.DS_Store
+
+# Unused local slide assets.
+quarto-files/assets/images/allcontributors-table.avif
+quarto-files/assets/images/rsl-sample.png

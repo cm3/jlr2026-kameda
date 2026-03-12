@@ -10,14 +10,12 @@
       "notice_text": "Original slide text and original figures by the author are licensed under CC BY 4.0. Third-party materials are excluded unless otherwise noted.",
       "exclusions": [
         "nihu_outline_chart",
-        "rekihaku_logo",
         "nihu_community_chart",
-        "nikkosan-engi",
-        "allcontributors_table_examples"
+        "nikkosan-engi"
       ],
       "target_path": "talk.qmd",
-      "used_in": [
-        "title-slide"
+      "target_refs": [
+        "#title-slide"
       ],
       "license": {
         "spdx": "CC-BY-4.0",
@@ -30,94 +28,79 @@
   "items": {
     "nihu_outline_chart": {
       "type": "image",
+      "local_path": "assets/images/nihu-outline-r6-1.jpg",
+      "retrieved_on": "2026-03-08",
       "source_url": "https://www.nihu.jp/files/site/img/mid4/outline_r6-1.jpg",
       "context_ref": "nihu_outline_page",
-      "retrieved_on": "2026-03-08",
-      "local_path": "assets/images/nihu-outline-r6-1.jpg",
+      "note": "NIHU の6機関＋本部の紹介",
+      "target_refs": [
+        "#nihu-about"
+      ],
+      "license": {
+        "status": "unknown",
+        "label": "unknown"
+      },
       "size_bytes": 81040,
       "sha256": "d7bfe8318da3cf945606eb9690ca391dc16b2c5e7c56577416ae220e2ae0c76e",
       "width": 936,
-      "height": 739,
-      "note": "NIHU の6機関＋本部の紹介",
-      "used_in": [
-        "nihu-about"
-      ],
-      "license": {
-        "status": "unknown",
-        "label": "unknown"
-      }
-    },
-    "rekihaku_logo": {
-      "type": "image",
-      "source_url": "https://www.rekihaku.ac.jp/assets/images/common/logo.svg",
-      "context_ref": "rekihaku_home_page",
-      "retrieved_on": "2026-03-08",
-      "local_path": "assets/images/rekihaku-logo.svg",
-      "size_bytes": 69730,
-      "sha256": "0912a10f0ad4e7fd4d132f773c22a18d1e3e944a1fd68a51107b58c34769fa83",
-      "note": "国立歴史民俗博物館のロゴ",
-      "used_in": [
-        "nihu-about"
-      ],
-      "license": {
-        "status": "unknown",
-        "label": "unknown"
-      }
+      "height": 739
     },
     "nihu_community_chart": {
       "type": "image",
+      "local_path": "assets/images/community2.png",
+      "retrieved_on": "2026-03-08",
       "source_url": "https://www.nihu.jp/files/site/img/mid4/community2.png",
       "context_ref": "nihu_corporation_page",
-      "retrieved_on": "2026-03-08",
-      "local_path": "assets/images/community2.png",
-      "size_bytes": 122812,
-      "sha256": "d5852918bc9be2125e84df925a2f0685ec28b51b8eb2c7d47315aaf5b5962ba1",
-      "width": 650,
-      "height": 317,
       "note": "第一義に大学、また、企業なども対象として、共同研究や共同利用をする立場であるということ。",
-      "used_in": [
-        "nihu-about-cont"
+      "target_refs": [
+        "#nihu-about-cont"
       ],
       "license": {
         "status": "unknown",
         "label": "unknown"
-      }
+      },
+      "size_bytes": 122812,
+      "sha256": "d5852918bc9be2125e84df925a2f0685ec28b51b8eb2c7d47315aaf5b5962ba1",
+      "width": 650,
+      "height": 317
     },
     "about-nihu": {
       "type": "quote",
       "text": "大学共同利用機関は「研究者コミュニティによって運営される研究機関」であり、各大学の枠を越え、全国の大学等の研究者に共同利用・共同研究の場を提供する中核拠点、国際的な頭脳循環のハブ、ならびに異分野融合・新分野創成を推進する役割を果たすとともに、各機関の特性を踏まえた機能強化に努めています。\n\nまた、個々の大学では維持することが難しい大規模な実験・観測施設、及びデータベースや研究資料等を整備して、大学等の研究者がこれらを利用し、効果的に先端的な共同研究ができるようにしています。",
       "source_ref": "nihu_corporation_page",
       "note": "大学共同利用機関についての説明。特に後者の「データベースや研究資料等を整備」がミッションであることの典拠。",
-      "used_in": [
-        "nihu-about-cont"
+      "target_refs": [
+        "#nihu-about-cont"
       ]
     },
     "matsuura_goethe_0211": {
       "type": "quote",
       "text": "どの生成AIがどの楽曲を学習しているのかは、正直、わからない。学習素材は全部隠されちゃっていて、生成された結果しか出てこないから。\n\n僕たちも、（権利を持っている）エイベックスの楽曲を全部学習させるということをやってみたことがある。古い楽曲でセールスが動かなくなっているものもあるのだから、それが動くとなれば、作曲家もOKしてくれるのではないかと考え、1つの楽曲のクレジットに10数名の作曲家が並ぶようなものができるのではないかと想定して。\n\nでも、エイベックスの楽曲だけを学習した生成AIよりも、何でも学習させているグレーな生成AIの方が、いい楽曲ができるんだよね。権利関係をきちんと守って学習している生成AIもあるけど、これだと全然いい楽曲ができない。一方、勝手にどんどん学習しちゃっているじゃないかという怪しい生成AIを使うと、めちゃめちゃいい楽曲ができる。\n\n学習している楽曲の権利者に対して、収益配分をきちんとすれば問題ないのかもしれないけど、いろいろな楽曲の要素がぐちゃぐちゃに混ざっているから分配するのも簡単ではない。\n\nでも、生成AIがなくなることは絶対にない。今あるサービスは違法だとされて消えてしまうかもしれないけど、合意されたルールの元、学習を進めて、配分もきちんと行うという生成AIサービスが出てくるのは間違いないと思う。作曲家も、これまではリスナーに好まれるように作曲をしてきたけど、これからはAIに学習されやすいように作曲をしていくことになるかもしれない。今はまだ何もわからないけど、だから面白い。",
       "source_ref": "yahoo_goethe_avex_ai_page",
-      "note": "AIの仕組みの理解には誤り、もしくは危ないところがあるが、違法サービスへの考え、利益が分配されるべきという考え、グレーなAIとホワイトなAIの性能についての一実験の結果報告について意義がある。分配についてのナイーブなモデルは、最近傍数個に対して報酬を与えるなど、事後的な計算で合意されうる可能性があるので、あまり本質的な批判にはならない。",
-      "used_in": []
+      "note": "AIの仕組みの理解には誤り、もしくは危ないところがあるが、違法サービスへの考え、利益が分配されるべきという考え、グレーなAIとホワイトなAIの性能についての一実験の結果報告について意義がある。分配についてのナイーブなモデルは、最近傍数個に対して報酬を与えるなど、事後的な計算で合意されうる可能性があるので、あまり本質的な批判にはならない。今回はクローリングの話は割愛",
+      "hidden_in_outline": true,
+      "target_refs": []
     },
     "researchmap_robot_txt": {
       "type": "quote",
       "text": "@HiromitsuTakagi\nぐぬぬ、せっかく手間かけてresearchmapにアップロードし終えたのに、生成AIから閲覧できないようですね。もう今や生成AIに読まれてナンボだというのに！ / \nうわー何これ？ 全部ブロックしてるの？自滅行為やん。アップロードした作業が水の泡。今どきAIに読まれないなんて！researchmapに置くんじゃなかったよ😢。",
       "source_ref": "hiromitsu_takagi_x_2026675034086142260",
-      "note": "ChatGPT はちゃんと robots.txt を読むので researchmap の個別ページを読みにいけないという話",
-      "used_in": []
+      "note": "ChatGPT はちゃんと robots.txt を読むので researchmap の個別ページを読みにいけないという話。今回はクローリングの話は割愛",
+      "hidden_in_outline": true,
+      "target_refs": []
     },
     "nihu_corporation_page": {
       "type": "webpage",
-      "title": "大学共同利用機関法人とは | 大学共同利用機関法人 人間文化研究機構",
       "source_url": "https://www.nihu.jp/ja/about/corporation.html",
       "accessed_on": "2026-03-08",
-      "used_in": []
+      "title": "大学共同利用機関法人とは | 大学共同利用機関法人 人間文化研究機構",
+      "target_refs": []
     },
     "yahoo_goethe_avex_ai_page": {
       "type": "webpage",
-      "title": "エイベックス松浦勝人「勝手に学習しちゃっている怪しい生成AIほど、めちゃめちゃいい楽曲を作る」（GOETHE） - Yahoo!ニュース",
       "source_url": "https://news.yahoo.co.jp/articles/85007da51764cadb76b5ba994974bf7dbb7b7654",
       "accessed_on": "2026-03-09",
+      "title": "エイベックス松浦勝人「勝手に学習しちゃっている怪しい生成AIほど、めちゃめちゃいい楽曲を作る」（GOETHE） - Yahoo!ニュース",
       "web_archive": {
         "service": "wayback",
         "status": "available",
@@ -125,13 +108,14 @@
         "snapshot_url": "https://web.archive.org/web/20260309021422/https://news.yahoo.co.jp/articles/85007da51764cadb76b5ba994974bf7dbb7b7654",
         "timestamp": "20260309021422"
       },
-      "used_in": []
+      "hidden_in_outline": true,
+      "target_refs": []
     },
     "hiromitsu_takagi_x_2026675034086142260": {
       "type": "webpage",
-      "title": "(21) Hiromitsu Takagi on X: \"うわー何これ？ 全部ブロックしてるの？自滅行為やん。アップロードした作業が水の泡。今どきAIに読まれないなんて！researchmapに置くんじゃなかったよ😢。 https://t.co/d0tBk35KJa\" / X",
       "source_url": "https://x.com/HiromitsuTakagi/status/2026675034086142260",
       "accessed_on": "2026-03-09",
+      "title": "(21) Hiromitsu Takagi on X: \"うわー何これ？ 全部ブロックしてるの？自滅行為やん。アップロードした作業が水の泡。今どきAIに読まれないなんて！researchmapに置くんじゃなかったよ😢。 https://t.co/d0tBk35KJa\" / X",
       "web_archive": {
         "service": "archive.md",
         "status": "available",
@@ -139,48 +123,64 @@
         "snapshot_url": "https://archive.md/x4kba",
         "method": "manual"
       },
-      "used_in": []
+      "hidden_in_outline": true,
+      "target_refs": []
     },
     "jedworkshop.github.io_jlr2026": {
       "type": "webpage",
-      "title": "日本語言語資源の構築と利用性の向上 (JLR2026) | NLP2026 Workshop on Japanese Language Resources",
       "source_url": "https://jedworkshop.github.io/JLR2026/",
       "accessed_on": "2026-03-08",
+      "title": "日本語言語資源の構築と利用性の向上 (JLR2026) | NLP2026 Workshop on Japanese Language Resources",
       "content_type": "text/html; charset=utf-8",
       "http_headers": {
         "etag": "\"69a0ce62-415f\"",
         "last_modified": "Thu, 26 Feb 2026 22:51:14 GMT"
       },
-      "used_in": []
+      "target_refs": []
+    },
+    "kaken.nii.ac.jp_25H01243": {
+      "type": "webpage",
+      "source_url": "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PLANNED-25H01243/",
+      "accessed_on": "2026-03-13",
+      "title": "KAKEN — 研究課題をさがす | 歴史知識辞書（ナレッジベース）の構築 (KAKENHI-PLANNED-25H01243)",
+      "related_refs": [
+        {
+          "ref": "dighis.rekihaku.ac.jp",
+          "relation": "project area"
+        }
+      ],
+      "target_refs": [
+        "#this-project"
+      ]
     },
     "nihonshi_kenkyu_page": {
       "type": "webpage",
-      "title": "日本史研究",
       "source_url": "https://www.nihonshiken.jp/%E6%97%A5%E6%9C%AC%E5%8F%B2%E7%A0%94%E7%A9%B6762%E5%8F%B7%EF%BC%882026%E5%B9%B42%E6%9C%88%EF%BC%89/",
       "accessed_on": "2026-03-08",
+      "title": "日本史研究",
       "note": "publisher: 日本史研究会",
-      "used_in": [
-        "target-journals"
+      "target_refs": [
+        "#target-journals"
       ]
     },
     "shigakukai_journal_page": {
       "type": "webpage",
-      "title": "史学雑誌",
       "source_url": "https://www.shigakukai.or.jp/journal/",
       "accessed_on": "2026-03-08",
+      "title": "史学雑誌",
       "note": "publisher: 公益財団法人史学会",
-      "used_in": [
-        "target-journals"
+      "target_refs": [
+        "#target-journals"
       ]
     },
     "rekihaku_kenkyu_hokoku_page": {
       "type": "webpage",
-      "title": "国立歴史民俗博物館研究報告",
       "source_url": "https://www.rekihaku.ac.jp/publication/requirement/",
       "accessed_on": "2026-03-08",
+      "title": "国立歴史民俗博物館研究報告",
       "note": "publisher: 国立歴史民俗博物館",
-      "used_in": [
-        "target-journals"
+      "target_refs": [
+        "#target-journals"
       ]
     },
     "include-language-availability": {
@@ -189,78 +189,71 @@
       "source_ref": "romanou2024includeevaluatingmultilinguallanguage",
       "locator": "2 PRELIMINARIES: LANGUAGE & KNOWLEDGE",
       "note": "日本語の言語資源はむしろ多い方（high / midium / low のうち high とされている）。でも、ベンチマークは足りてない。特に文化とかの側面に入り込んだものは。",
-      "used_in": [
-        "why-new-layer"
+      "target_refs": [
+        "#why-new-layer"
       ]
     },
     "nihu_outline_page": {
       "type": "webpage",
-      "title": "人間文化研究機構とは | 大学共同利用機関法人 人間文化研究機構",
       "source_url": "https://www.nihu.jp/ja/about/outline.html",
       "accessed_on": "2026-03-09",
-      "used_in": []
-    },
-    "rekihaku_home_page": {
-      "type": "webpage",
-      "title": "大学共同利用機関法人 人間文化研究機構 | 国立歴史民俗博物館",
-      "source_url": "https://www.rekihaku.ac.jp/",
-      "accessed_on": "2026-03-09",
-      "used_in": []
+      "title": "人間文化研究機構とは | 大学共同利用機関法人 人間文化研究機構",
+      "target_refs": []
     },
     "clrd.ninjal.ac.jp": {
       "type": "webpage",
-      "title": "国語研コーパスポータル",
       "source_url": "https://clrd.ninjal.ac.jp/",
       "accessed_on": "2026-03-10",
+      "title": "国語研コーパスポータル",
       "content_type": "text/html",
       "note": "国語研はコーパスをたくさん提供していて自然言語処理学会の方にもよく利用されているはず",
-      "used_in": [
-        "existing-initiatives"
+      "target_refs": [
+        "#existing-initiatives"
       ]
     },
     "current.ndl.go.jp_257542": {
       "type": "webpage",
-      "title": "国文学研究資料館（国文研）と情報・システム研究機構（ROIS）、「大規模言語モデルの開発に関する覚書」を締結 | カレントアウェアネス・ポータル",
       "source_url": "https://current.ndl.go.jp/car/257542",
       "accessed_on": "2026-03-10",
+      "title": "国文学研究資料館（国文研）と情報・システム研究機構（ROIS）、「大規模言語モデルの開発に関する覚書」を締結 | カレントアウェアネス・ポータル",
       "content_type": "text/html; charset=UTF-8",
-      "used_in": []
+      "target_refs": []
     },
     "nijl-rois": {
       "type": "quote",
       "text": "国文研では主に古典籍のテキストデータの提供等により、ROIS国立情報学研究所（NII）大規模言語モデル研究開発センター（LLMC）による大規模言語モデルの研究開発に協力する",
       "source_ref": "current.ndl.go.jp_257542",
       "note": "国文研も直接LLMの開発のためにデータセット提供をしている。特に歴史的典籍の画像データをテキストデータにして提供する予定。",
-      "used_in": [
-        "existing-initiatives"
+      "target_refs": [
+        "#existing-initiatives"
       ]
     },
     "github.com_honkoku-data": {
       "type": "webpage",
-      "title": "GitHub - yuta1984/honkoku-data: 歴史資料の市民参加型翻刻プラットフォーム「みんなで翻刻」のテキストデータ置き場です。 / Transcription texts created on Minna de Honkoku (https://honkoku.org), a crowdsourced transcription platform for historical Japanese documents. · GitHub",
       "source_url": "https://github.com/yuta1984/honkoku-data",
       "accessed_on": "2026-03-10",
+      "title": "GitHub - yuta1984/honkoku-data: 歴史資料の市民参加型翻刻プラットフォーム「みんなで翻刻」のテキストデータ置き場です。 / Transcription texts created on Minna de Honkoku (https://honkoku.org), a crowdsourced transcription platform for historical Japanese documents. · GitHub",
       "content_type": "text/html; charset=utf-8",
       "http_headers": {
         "etag": "W/\"2d9397c31c9f295899dc34357a211bdc\""
       },
       "note": "歴博の橋本氏による「みんなで翻刻」プロジェクトによって通算10,800人強の人々により4,800万文字を越える翻刻をしたデータを公開している。CC BY-SA 4.0",
-      "used_in": [
-        "existing-initiatives"
+      "target_refs": [
+        "#existing-initiatives"
       ]
     },
     "github.com_ndl-minhon-ocrdataset": {
       "type": "webpage",
-      "title": "GitHub - ndl-lab/ndl-minhon-ocrdataset: NDL古典籍OCR学習用データセット（みんなで翻刻加工データ） · GitHub",
       "source_url": "https://github.com/ndl-lab/ndl-minhon-ocrdataset",
       "accessed_on": "2026-03-10",
+      "title": "GitHub - ndl-lab/ndl-minhon-ocrdataset: NDL古典籍OCR学習用データセット（みんなで翻刻加工データ） · GitHub",
       "content_type": "text/html; charset=utf-8",
       "http_headers": {
         "etag": "W/\"1bc2fd83df87049605e76217e0f2167d\""
       },
       "note": "「みんなで翻刻」のデータセットをNDLがOCR用に編集したもの。CC BY-SA 4.0",
-      "used_in": [
-        "existing-initiatives"
+      "target_refs": [
+        "#existing-initiatives"
       ]
     },
     "jlr2026-about": {
@@ -268,35 +261,37 @@
       "text": "自然言語処理、特に昨今その中核をなす基盤モデル開発における各種タスクの訓練、評価、分析には、注釈付きコーパスなどの言語資源が必要不可欠である。 英語を中心に多くの言語資源が構築、公開されているが、日本語の言語資源は不足している。 この状況は、日本語の言語処理技術や基盤モデルの迅速な発展を阻害する要因となっている。\n\n本ワークショップでは、学習データや評価ベンチマーク、マルチモーダルデータセットなどの日本語言語資源の構築方法そのものに加えて、基盤モデルの構築方法、正確性・安全性等の評価、利用性を高めるためのライセンス設定など、言語資源の普及および応用を容易にするための取り組みについて集中的に議論する。 これによって、日本語言語資源の構築、公開の流れを加速し、研究・産業双方での応用を促進することを目指す。",
       "source_ref": "jedworkshop.github.io_jlr2026",
       "note": null,
-      "used_in": [
-        "this-project"
+      "target_refs": [
+        "#this-project"
       ]
     },
     "slides_0226presentation": {
       "type": "slides",
-      "retrieved_on": "2026-03-10",
       "local_path": "../ref/0226presentation.pptx",
-      "size_bytes": 2024356,
-      "sha256": "9548acc878154f956cd4daadd12e2ddaaa46e1feadf7db4d8994c45769553ec2",
-      "used_in": [
-        "pd-by"
-      ],
+      "retrieved_on": "2026-03-10",
+      "hidden_in_outline": true,
+      "target_refs": [],
       "license": {
         "status": "unknown",
         "label": "unknown"
-      }
+      },
+      "size_bytes": 2024356,
+      "sha256": "9548acc878154f956cd4daadd12e2ddaaa46e1feadf7db4d8994c45769553ec2",
+      "note": "中身に分解して、それぞれ ref を入れた"
     },
     "en.wikipedia.org_licence_laundering": {
       "type": "webpage",
-      "title": "Licence laundering - Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Licence_laundering",
       "accessed_on": "2026-03-10",
+      "title": "Licence laundering - Wikipedia",
       "content_type": "text/html; charset=UTF-8",
       "http_headers": {
         "last_modified": "Sat, 28 Feb 2026 16:13:16 GMT",
         "content_language": "en"
       },
-      "used_in": [],
+      "target_refs": [
+        "#license-laundering"
+      ],
       "license": {
         "status": "explicit",
         "checked_on": "2026-03-10",
@@ -319,20 +314,22 @@
       "text": "Licence laundering or license laundering occurs when a creative work under copyright is copied by another party, who then replaces the original licence with a different one. This party then illegitimately distributes the work with the new licence.",
       "source_ref": "en.wikipedia.org_licence_laundering",
       "note": "ライセンスの訂正解釈は一歩誤るとライセンス・ロンダリングになってしまう。",
-      "used_in": []
+      "target_refs": [
+        "#license-laundering"
+      ]
     },
     "en.wikipedia.org_data_laundering": {
       "type": "webpage",
-      "title": "Data laundering - Wikipedia",
       "source_url": "https://en.wikipedia.org/wiki/Data_laundering",
       "accessed_on": "2026-03-10",
+      "title": "Data laundering - Wikipedia",
       "content_type": "text/html; charset=UTF-8",
       "http_headers": {
         "last_modified": "Sat, 28 Feb 2026 16:14:19 GMT",
         "content_language": "en"
       },
-      "used_in": [
-        "license-laundering"
+      "target_refs": [
+        "#license-laundering"
       ],
       "license": {
         "status": "explicit",
@@ -356,28 +353,28 @@
       "text": "Data laundering is the conversion of stolen data so that it may be sold or used by ostensibly legitimate databases. ZDNET has described the process as \"obscuring, removing, or fabricating the provenance of illegally obtained data such that it may be used for lawful purposes\".",
       "source_ref": "en.wikipedia.org_data_laundering",
       "note": "データロンダリングは来歴をきちんと記述し、共有することで防ぎうるんじゃないか。",
-      "used_in": [
-        "license-laundering"
+      "target_refs": [
+        "#license-laundering"
       ]
     },
     "www.dataprovenance.org": {
       "type": "webpage",
-      "title": "Data Provenance Initiative",
       "source_url": "https://www.dataprovenance.org/",
       "accessed_on": "2026-03-10",
+      "title": "Data Provenance Initiative",
       "content_type": "text/html; charset=utf-8",
       "http_headers": {
         "etag": "\"7acd52dd40095a09ee4c6160b4348777\"",
         "last_modified": "Thu, 05 Mar 2026 02:03:30 GMT"
       },
       "note": "Data Provenance Initiative は、監査研究とその公開 explorer を含む取り組みであり、id:longpre2024audit はその代表的な論文成果、dataprovenance.org はその実データを辿る公開インターフェースです。",
-      "used_in": []
+      "target_refs": []
     },
     "www.nii.ac.jp_1018": {
       "type": "webpage",
-      "title": "歴史的地名の「行政区画変遷」を大規模オープンデータ化～『日本歴史地名大系』を平凡社地図出版との協働により機械可読データとして強化～ - 国立情報学研究所 / National Institute of Informatics",
       "source_url": "https://www.nii.ac.jp/news/release/2023/1018.html",
       "accessed_on": "2026-03-10",
+      "title": "歴史的地名の「行政区画変遷」を大規模オープンデータ化～『日本歴史地名大系』を平凡社地図出版との協働により機械可読データとして強化～ - 国立情報学研究所 / National Institute of Informatics",
       "content_type": "text/html",
       "web_archive": {
         "service": "wayback",
@@ -388,114 +385,149 @@
         "save_error": "The read operation timed out",
         "requested_on": "2026-03-10"
       },
-      "used_in": []
+      "target_refs": [
+        "#structured-layer"
+      ]
     },
     "codh-heibon": {
       "type": "quote",
       "text": "情報・システム研究機構　データサイエンス共同利用基盤施設 人文学オープンデータ共同利用センター（以下ROIS-DS CODH、センター長 北本朝展）と株式会社平凡社地図出版（代表取締役 西田裕一）は、『日本歴史地名大系』の機械可読データ化に向けた協働を推進し、このたび歴史的地名の「行政区画変遷」に関する大規模オープンデータを公開しました。",
       "source_ref": "www.nii.ac.jp_1018",
       "note": "ジャパンナレッジ項目IDと地名、読み、緯度経度などを1レコードとするデータセットなどを公開。詳細情報はジャパンナレッジを介して平凡社の『日本歴史地名大系』にナビゲートされるので、Win-Win な連携になっている。",
-      "used_in": []
+      "target_refs": [
+        "#structured-layer"
+      ]
     },
     "dighis.rekihaku.ac.jp": {
       "type": "webpage",
-      "title": "歴史情報学の創成 – 新たな歴史学の可能性を切り開く",
       "source_url": "https://dighis.rekihaku.ac.jp/",
       "accessed_on": "2026-03-10",
+      "title": "歴史情報学の創成 – 新たな歴史学の可能性を切り開く",
       "content_type": "text/html; charset=UTF-8",
       "note": "Public History 含め歴史学全体のDXに取り組む科研",
-      "used_in": []
+      "target_refs": []
     },
     "dh.nihu.jp_dihuco": {
       "type": "webpage",
-      "title": "NIHU DH　人間文化研究機構DH促進事業ウェブサイト",
       "source_url": "https://dh.nihu.jp/dihuco",
       "accessed_on": "2026-03-10",
+      "title": "NIHU DH　人間文化研究機構DH促進事業ウェブサイト",
       "content_type": "text/html;charset=utf-8",
-      "note": "人間文化研究機構が文部科学省から「人文学・社会科学のＤＸ化に向けた研究開発推進事業」（2024〜2026年度）として受託している事業。特に構造化テキストと地名についてのデジタル基盤の構築と活用に取り組む。",
-      "used_in": []
+      "note": "人間文化研究機構が文部科学省から「人文学・社会科学のＤＸ化に向けた研究開発推進事業」（2024〜2026年度）として受託している事業。特に構造化テキストと地名についてのデジタル基盤の構築と活用に取り組む。今回はこれには言及せず",
+      "hidden_in_outline": true,
+      "target_refs": []
     },
     "PD-BY-suzuki": {
       "type": "image",
+      "local_path": "assets/images/PD-BY-suzuki.png",
+      "retrieved_on": "2026-03-10",
       "description": "「デジタル・ヒューマニティーズ（DH）研究に関する権利問題ガイド」に出てくる PD-BY の例",
       "source_url": "https://dh.nihu.jp/projects/right/post/kenri_001",
       "context_ref": "dhrights2024guide",
-      "retrieved_on": "2026-03-10",
-      "local_path": "assets/images/PD-BY-suzuki.png",
-      "size_bytes": 456763,
-      "sha256": "c00766ee84d96f836facd1941a277c7f450cfdc4a680e8b17d38d7614d025350",
-      "width": 1392,
-      "height": 1216,
       "note": "出典の記載例: DH 権利問題支援ツール検討会「デジタル・ヒューマニティーズ(DH)研究に関する権利問題ガイド」(2024 年 3 月)",
-      "used_in": [
-        "pd-by"
+      "target_refs": [
+        "#pd-by"
       ],
       "license": {
         "status": "unknown",
         "label": "unknown"
-      }
+      },
+      "size_bytes": 456763,
+      "sha256": "c00766ee84d96f836facd1941a277c7f450cfdc4a680e8b17d38d7614d025350",
+      "width": 1392,
+      "height": 1216
     },
     "llmc.nii.ac.jp_answercarefully-dataset": {
       "type": "webpage",
-      "title": "AnswerCarefully Dataset ｜ 国立情報学研究所 大規模言語モデル研究開発センター",
       "source_url": "https://llmc.nii.ac.jp/answercarefully-dataset/",
       "accessed_on": "2026-03-10",
+      "title": "AnswerCarefully Dataset ｜ 国立情報学研究所 大規模言語モデル研究開発センター",
       "content_type": "text/html; charset=UTF-8",
       "note": "id:suzuki2025answercarefully の成果を公開している webpage",
-      "used_in": []
+      "hidden_in_outline": true,
+      "target_refs": []
     },
     "rsl-sample": {
       "type": "image",
-      "description": "Really Simple Licensing のサンプルコード",
-      "context_url": "https://rslstandard.org/",
-      "context_title": "RSL: Really Simple Licensing",
-      "context_accessed_on": "2026-03-10",
-      "retrieved_on": "2026-03-10",
       "local_path": "assets/images/rsl-sample.png",
+      "retrieved_on": "2026-03-10",
+      "description": "Really Simple Licensing のサンプルコード",
+      "context_ref": "rslstandard.org",
+      "hidden_in_outline": true,
+      "target_refs": [],
+      "license": {
+        "status": "unknown",
+        "label": "unknown"
+      },
       "size_bytes": 345360,
       "sha256": "7fe673445b7bf071b615efd579b041c4efb16a1f267cda17446b26bc6acda1f6",
       "width": 1808,
       "height": 1294,
-      "used_in": [],
-      "license": {
-        "status": "unknown",
-        "label": "unknown"
-      }
+      "note": "今回はクローリングの話は割愛"
     },
     "grobid-ccby": {
       "type": "quote",
       "text": "将来的なデータセットの公開を見据え，J-STAGE上でCC-BYまたはCC-BY-SAのライセンスが付与された論文PDFを検索した。",
       "source_ref": "kamoto2025japanesepdf",
       "note": "日本史においてそれはない。",
-      "used_in": [
-        "non-open-journals"
+      "target_refs": [
+        "#non-open-journals"
       ]
-    },
-    "jpcoar.repo.nii.ac.jp_2000689": {
-      "type": "webpage",
-      "title": "JPCOARリポジトリ",
-      "source_url": "https://jpcoar.repo.nii.ac.jp/records/2000689",
-      "accessed_on": "2026-03-11",
-      "content_type": "text/html; charset=utf-8",
-      "used_in": []
     },
     "japanese-history-and-license": {
       "type": "quote",
       "text": "日本史という研究分野の性質として、投稿された研究論文の自由な二次利用について、会から積極的に啓蒙する必要はないと考えており、会員に対してもライセンスが取得できるなどの案内はしない。過去にそういった点について特に要望がなかったため、ライセンスの付与について現時点で急いで議論する必要はない。",
-      "source_ref": "jpcoar.repo.nii.ac.jp_2000689",
+      "source_ref": "jpcoar2026doilicensehearing",
       "note": "日本史においてなかなかオープンライセンスの論文誌が生まれないだろうと感じさせるヒアリングの文。「ライセンスが取得できる」という言い回しも、オープンライセンスからの距離を感じる。",
-      "used_in": [
-        "non-open-journals"
+      "target_refs": [
+        "#non-open-journals"
       ]
     },
     "japanese-history-and-license-2": {
       "type": "quote",
       "text": "紀要に掲載された論文を著者自身が別の著作物に再利用する場合に発行元の許諾が必要になるなど、発行元によって方針が違う。論文に一律のライセンスが振られていれば、著者が自身の論文が自由に取り扱えるというメリットがある。",
-      "source_ref": "jpcoar.repo.nii.ac.jp_2000689",
+      "source_ref": "jpcoar2026doilicensehearing",
       "note": "こういうニーズがあるのならばオープンライセンスがすすんでも良さそうなのに。",
-      "used_in": [
-        "non-open-journals"
+      "target_refs": [
+        "#non-open-journals"
       ]
+    },
+    "allcontributors_specification": {
+      "type": "webpage",
+      "source_url": "https://allcontributors.org/en/specification/",
+      "accessed_on": "2026-03-11",
+      "title": "Specification | All Contributors",
+      "target_refs": [
+        "#all-contributors"
+      ]
+    },
+    "nikkosan-engi": {
+      "type": "image",
+      "local_path": "assets/images/nikkosan-engi.png",
+      "retrieved_on": "2026-03-11",
+      "description": "[論文] 会津における歴史文化研究拠点の伝承と記録 : 『新編会津風土記』の分析 (III 歴史文化研究拠点の諸相)",
+      "source_url": "https://rekihaku.repo.nii.ac.jp/records/2000213",
+      "context_ref": "rekihaku_houkoku_264_14",
+      "note": "読み解きの例の出典",
+      "target_refs": [
+        "#example-image"
+      ],
+      "license": {
+        "status": "unknown",
+        "label": "unknown"
+      },
+      "size_bytes": 428206,
+      "sha256": "7b4fa2c1fcfce8f7a78783f2c33c2721ee966097f2ff152989c4db4d3569498c",
+      "width": 1026,
+      "height": 820
+    },
+    "rslstandard.org": {
+      "type": "webpage",
+      "source_url": "https://rslstandard.org/",
+      "accessed_on": "2026-03-10",
+      "title": "RSL: Really Simple Licensing",
+      "hidden_in_outline": true,
+      "target_refs": []
     },
     "inan2023llamaguard": {
       "type": "bibliography_entry",
@@ -505,7 +537,8 @@
       "year": "2023",
       "month": "dec",
       "file": "../ref/408725049_3688557441468029_8103913771964668529_n.pdf",
-      "note": "Metadata inferred from local PDF first page; verify before publication."
+      "note": "Metadata inferred from local PDF first page; verify before publication. ETHICSの詳しい話も今回は割愛",
+      "hidden_in_outline": true
     },
     "niki2026kaizaisei": {
       "type": "bibliography_entry",
@@ -521,8 +554,8 @@
       "accessed_on": "2026-03-08",
       "file": "../ref/nihonshi-kenkyu-2026-02",
       "note": "Local source at ../ref/nihonshi-kenkyu-2026-02 is scans plus OCR-derived transcript, not a publisher PDF. Metadata checked against the issue page on 2026-03-08.",
-      "used_in": [
-        "target-journals"
+      "target_refs": [
+        "#target-journals"
       ]
     },
     "romanou2024includeevaluatingmultilinguallanguage": {
@@ -532,9 +565,10 @@
       "author": "Angelika Romanou and Negar Foroutan and Anna Sotnikova and Zeming Chen and Sree Harsha Nelaturu and Shivalika Singh and Rishabh Maheshwary and Micol Altomare and Mohamed A. Haggag and Snegha A and Alfonso Amayuelas and Azril Hafizi Amirudin and Viraat Aryabumi and Danylo Boiko and Michael Chang and Jenny Chim and Gal Cohen and Aditya Kumar Dalmia and Abraham Diress and Sharad Duwal and Daniil Dzenhaliou and Daniel Fernando Erazo Florez and Fabian Farestam and Joseph Marvin Imperial and Shayekh Bin Islam and Perttu Isotalo and Maral Jabbarishiviari and Börje F. Karlsson and Eldar Khalilov and Christopher Klamm and Fajri Koto and Dominik Krzemiński and Gabriel Adriano de Melo and Syrielle Montariol and Yiyang Nan and Joel Niklaus and Jekaterina Novikova and Johan Samir Obando Ceron and Debjit Paul and Esther Ploeger and Jebish Purbey and Swati Rajwal and Selvan Sunitha Ravi and Sara Rydell and Roshan Santhosh and Drishti Sharma and Marjana Prifti Skenduli and Arshia Soltani Moakhar and Bardia Soltani Moakhar and Ran Tamir and Ayush Kumar Tarun and Azmine Toushik Wasi and Thenuka Ovin Weerasinghe and Serhan Yilmaz and Mike Zhang and Imanol Schlag and Marzieh Fadaee and Sara Hooker and Antoine Bosselut",
       "year": "2024",
       "source_url": "https://arxiv.org/abs/2411.19799",
-      "eprint": "2411.19799",
-      "archiveprefix": "arXiv",
-      "primaryclass": "cs.CL"
+      "target_refs": [
+        "#why-new-layer"
+      ],
+      "note": "arXiv preprint 2411.19799; subject: cs.CL."
     },
     "longpre2024audit": {
       "type": "bibliography_entry",
@@ -547,7 +581,16 @@
       "number": "12",
       "pages": "1419--1431",
       "doi": "10.1038/s42256-024-00878-8",
-      "source_url": "https://www.nature.com/articles/s42256-024-00878-8"
+      "source_url": "https://www.nature.com/articles/s42256-024-00878-8",
+      "target_refs": [
+        "#license-laundering"
+      ],
+      "related_refs": [
+        {
+          "ref": "www.dataprovenance.org",
+          "relation": "dataset explorer"
+        }
+      ]
     },
     "c2pa2025spec": {
       "type": "bibliography_entry",
@@ -557,16 +600,10 @@
       "year": "2025",
       "month": "may",
       "source_url": "https://spec.c2pa.org/specifications/specifications/2.2/specs/C2PA_Specification.html",
-      "note": "Accessed 2026-03-10"
-    },
-    "ccpdm10": {
-      "type": "bibliography_entry",
-      "entry_type": "misc",
-      "title": "Public Domain Mark 1.0",
-      "author": "{Creative Commons}",
-      "year": "2026",
-      "source_url": "https://creativecommons.org/publicdomain/mark/1.0/",
-      "note": "Accessed 2026-03-11"
+      "note": "Accessed 2026-03-10",
+      "target_refs": [
+        "#license-laundering"
+      ]
     },
     "takeshita2025jethics": {
       "type": "bibliography_entry",
@@ -578,7 +615,8 @@
       "month": "mar",
       "pages": "317--322",
       "source_url": "https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/Q1-3.pdf",
-      "note": "大規模で常識に属するような倫理についても様々なデータセットをクラウドワーカーを雇って作っている。我々の促進する個々の人文系データセットに関する検討はもっと詳細で複雑になることが期待される。"
+      "note": "大規模で常識に属するような倫理についても様々なデータセットをクラウドワーカーを雇って作っている。我々の促進する個々の人文系データセットに関する検討はもっと詳細で複雑になることが期待される。ETHICSの詳しい話も今回は割愛",
+      "hidden_in_outline": true
     },
     "suzuki2025answercarefully": {
       "type": "bibliography_entry",
@@ -590,7 +628,14 @@
       "month": "mar",
       "pages": "749--754",
       "source_url": "https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/Q2-3.pdf",
-      "note": "NLP2025, poster Q2-3"
+      "note": "NLP2025, poster Q2-3 ETHICSの詳しい話も今回は割愛",
+      "hidden_in_outline": true,
+      "related_refs": [
+        {
+          "ref": "llmc.nii.ac.jp_answercarefully-dataset",
+          "relation": "dataset publication"
+        }
+      ]
     },
     "kamoto2025japanesepdf": {
       "type": "bibliography_entry",
@@ -601,19 +646,9 @@
       "year": "2025",
       "month": "mar",
       "source_url": "https://www.anlp.jp/proceedings/annual_meeting/2025/pdf_dir/A3-4.pdf",
-      "note": "NLP2025, oral A3-4"
-    },
-    "dhrights2024guide": {
-      "type": "bibliography_entry",
-      "entry_type": "misc",
-      "title": "デジタル・ヒューマニティーズ（DH）研究に関する権利問題ガイド",
-      "author": "DH権利問題支援ツール検討会",
-      "year": "2024",
-      "month": "apr",
-      "source_url": "https://dh.nihu.jp/projects/right/post/kenri_001",
-      "note": "2024-04-02 公開。ガイド本文はページ先から Google Drive で提供",
-      "used_in": [
-        "pd-by"
+      "note": "NLP2025, oral A3-4",
+      "target_refs": [
+        "#non-open-journals"
       ]
     },
     "jpcoar2026doilicensehearing": {
@@ -622,12 +657,42 @@
       "title": "DOI・ライセンスに関するヒアリング調査について（2022年度版）",
       "author": "{JPCOARコンテンツ流通促進作業部会 DOIチーム}",
       "publisher": "オープンアクセスリポジトリ推進協会",
-      "year": "2026",
-      "month": "feb",
+      "year": "2022",
+      "month": "aug",
       "doi": "10.34477/0002000689",
       "source_url": "https://jpcoar.repo.nii.ac.jp/records/2000689",
-      "note": "公開日は 2026-02-06。PDF: https://jpcoar.repo.nii.ac.jp/record/2000689/files/%E3%80%90%E5%A0%B1%E5%91%8A%E6%9B%B8%E3%80%91DOI%E3%83%BB%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%83%92%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%882022%E5%B9%B4%E5%BA%A6%E7%89%88%EF%BC%89.pdf",
-      "howpublished": "JPCOARリポジトリ"
+      "note": "報告書日付は 2022-08-01。JPCOARリポジトリ record / DOI の公開日は 2026-02-06。PDF: https://jpcoar.repo.nii.ac.jp/record/2000689/files/%E3%80%90%E5%A0%B1%E5%91%8A%E6%9B%B8%E3%80%91DOI%E3%83%BB%E3%83%A9%E3%82%A4%E3%82%BB%E3%83%B3%E3%82%B9%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E3%83%92%E3%82%A2%E3%83%AA%E3%83%B3%E3%82%B0%E8%AA%BF%E6%9F%BB%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%EF%BC%882022%E5%B9%B4%E5%BA%A6%E7%89%88%EF%BC%89.pdf",
+      "target_refs": [
+        "#non-open-journals"
+      ]
+    },
+    "dhrights2024guide": {
+      "type": "bibliography_entry",
+      "entry_type": "misc",
+      "title": "デジタル・ヒューマニティーズ（DH）研究に関する権利問題ガイド",
+      "author": "{DH権利問題支援ツール検討会}",
+      "year": "2024",
+      "month": "apr",
+      "source_url": "https://dh.nihu.jp/projects/right/post/kenri_001",
+      "note": "NIHU DH 人間文化研究機構DH促進事業ウェブサイトで公開。ガイド本文はページ先から Google Drive で提供",
+      "target_refs": [
+        "#pd-by"
+      ]
+    },
+    "ishioka2009koutei": {
+      "type": "bibliography_entry",
+      "entry_type": "techreport",
+      "title": "「校訂」の著作権法における位置",
+      "author": "石岡, 克俊",
+      "number": "116",
+      "year": "2009",
+      "month": "feb",
+      "doi": "10.14991/004.00000116-0001",
+      "note": "Keio Economic Observatory, KEO discussion paper No.116 (2009.2).",
+      "source_url": "https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/AA10715861-00000116-0001.pdf?file_id=58323",
+      "target_refs": [
+        "#license-laundering-2"
+      ]
     },
     "rekihaku_houkoku_264_14": {
       "type": "bibliography_entry",
@@ -641,56 +706,10 @@
       "pages": "35--60",
       "doi": "10.24619/0002000213",
       "source_url": "https://rekihaku.repo.nii.ac.jp/records/2000213",
-      "used_in": [
-        "example-record"
+      "target_refs": [
+        "#example-image",
+        "#example-record"
       ]
-    },
-    "allcontributors_specification": {
-      "type": "webpage",
-      "title": "Specification | All Contributors",
-      "source_url": "https://allcontributors.org/en/specification/",
-      "accessed_on": "2026-03-11",
-      "used_in": []
-    },
-    "allcontributors_table_examples": {
-      "type": "image",
-      "description": "All Contributors specification の contributor category examples",
-      "source_url": "https://allcontributors.org/_astro/contributors-table-small.Crv4--Ts_Z2lpNap.avif",
-      "context_ref": "allcontributors_specification",
-      "retrieved_on": "2026-03-11",
-      "local_path": "assets/images/allcontributors-table.avif",
-      "size_bytes": 43205,
-      "sha256": "8ce4ca0477bca9248927e55c5dd67dcbaca27c5067c87dc09bf6b19dc6c16287",
-      "width": 1880,
-      "height": 710,
-      "note": "All Contributors のカテゴリ例。CONTRIBUTORS.md の役割分解イメージに近い。",
-      "used_in": [
-        "all-contributors"
-      ],
-      "license": {
-        "status": "unknown",
-        "label": "unknown"
-      }
-    },
-    "nikkosan-engi": {
-      "type": "image",
-      "description": "[論文] 会津における歴史文化研究拠点の伝承と記録 : 『新編会津風土記』の分析 (III 歴史文化研究拠点の諸相)",
-      "source_url": "https://rekihaku.repo.nii.ac.jp/records/2000213",
-      "context_ref": "rekihaku_houkoku_264_14",
-      "retrieved_on": "2026-03-11",
-      "local_path": "assets/images/nikkosan-engi.png",
-      "size_bytes": 428206,
-      "sha256": "7b4fa2c1fcfce8f7a78783f2c33c2721ee966097f2ff152989c4db4d3569498c",
-      "width": 1026,
-      "height": 820,
-      "note": "読み解きの例の出典",
-      "used_in": [
-        "example-image"
-      ],
-      "license": {
-        "status": "unknown",
-        "label": "unknown"
-      }
     }
   }
 }

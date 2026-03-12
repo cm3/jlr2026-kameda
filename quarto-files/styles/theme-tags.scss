@@ -1,46 +1,20 @@
 /*-- scss:mixins --*/
 
-$tag-badge-font-size: 0.42em;
-$tag-badge-letter-spacing: 0.08em;
-$tag-badge-padding: 0.18em 0.5em 0.16em;
-$tag-badge-radius: 999px;
-$tag-badge-gap: 0.55em;
-
 $tone-main: #4d5a6a;
-$tone-digression: #6b7280;
-$tone-detail: #355c7d;
-$tone-cut: #8a5a44;
-$tone-aside: #68727f;
-$tone-paper-seed: #6c7a62;
+$tone-footnote: #68727f;
 
-@mixin title-badge($label, $tone, $background-alpha: 0.08, $border-alpha: 0.22, $text-alpha: 0.9) {
-  content: $label;
-  display: inline-block;
-  margin-left: $tag-badge-gap;
-  padding: $tag-badge-padding;
-  border: 1px solid rgba($tone, $border-alpha);
-  border-radius: $tag-badge-radius;
-  background: rgba($tone, $background-alpha);
-  color: rgba($tone, $text-alpha);
-  font-size: $tag-badge-font-size;
-  font-weight: 600;
-  letter-spacing: $tag-badge-letter-spacing;
-  line-height: 1;
-  vertical-align: middle;
-}
-
-@mixin title-accent($tone, $border-alpha: 0.3) {
-  padding-left: 0.55em;
-  border-left: 0.14em solid rgba($tone, $border-alpha);
-}
-
-@mixin aside-block($tone, $background-alpha: 0.04, $border-alpha: 0.3) {
+@mixin footnote-block($tone, $background-alpha: 0.04, $border-alpha: 0.3) {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
   margin: 1rem 0 0;
   padding: 0.65rem 0.9rem;
   border-left: 0.22rem solid rgba($tone, $border-alpha);
   background: rgba($tone, $background-alpha);
   font-size: 0.84em;
   color: rgba(#000, 0.78);
+  break-inside: avoid;
+  page-break-inside: avoid;
 }
 
 @mixin centered-title-slide {
@@ -150,38 +124,6 @@ $tone-paper-seed: #6c7a62;
   }
 }
 
-.reveal img.inline-logo {
-  display: inline-block;
-  height: 0.95em;
-  width: auto;
-  margin: 0 0.14em;
-  vertical-align: -0.12em;
-  background: transparent;
-  border: 0;
-  box-shadow: none;
-}
-
-.reveal .footer.footer-default {
-  width: auto;
-  right: 5.4rem;
-  bottom: 0.25rem;
-  text-align: right;
-}
-
-.reveal .footer-cc-badge {
-  display: block;
-  max-height: 2rem;
-  width: auto;
-  margin: 0;
-  border: 0;
-  background: transparent;
-  box-shadow: none;
-}
-
-.reveal .slide-number {
-  z-index: 3;
-}
-
 .reveal .slides section.material {
   font-size: 0.72em;
 
@@ -196,55 +138,16 @@ $tone-paper-seed: #6c7a62;
   }
 }
 
-.reveal .slides section.main {
-  > h1::after,
-  > h2::after {
-    @include title-badge("MAIN", $tone-main);
-  }
+.reveal .footnote {
+  @include footnote-block($tone-footnote);
 }
 
-.reveal .slides section.digression {
-  > h1::after,
-  > h2::after {
-    @include title-badge("余談", $tone-digression, 0.07, 0.2, 0.82);
-  }
+.reveal .footnote > div {
+  display: block;
 }
 
-.reveal .slides section.detail {
-  > h1::after,
-  > h2::after {
-    @include title-badge("技術詳細", $tone-detail, 0.09, 0.24, 0.9);
-  }
-}
-
-.reveal .slides section.cut-first {
-  > h1,
-  > h2 {
-    @include title-accent($tone-cut, 0.34);
-  }
-
-  > h1::after,
-  > h2::after {
-    @include title-badge("CUT", $tone-cut, 0.07, 0.24, 0.86);
-  }
-}
-
-.reveal .aside {
-  @include aside-block($tone-aside);
-}
-
-.reveal .aside.digression {
-  border-left-color: rgba($tone-digression, 0.34);
-  background: rgba($tone-digression, 0.05);
-}
-
-.reveal .aside.detail {
-  border-left-color: rgba($tone-detail, 0.34);
-  background: rgba($tone-detail, 0.05);
-}
-
-.reveal .paper-seed {
-  border-bottom: 1px dotted rgba($tone-paper-seed, 0.25);
+.reveal .footnote p {
+  margin: 0;
 }
 
 .reveal .slides section.full-figure {
@@ -287,7 +190,7 @@ $tone-paper-seed: #6c7a62;
     margin: 0;
   }
 
-  .aside,
+  .footnote,
   .note {
     margin-top: 0.45rem;
     font-size: 0.76em;
@@ -352,4 +255,21 @@ $tone-paper-seed: #6c7a62;
 .reveal .slides section#all-contributors ul li {
   margin-top: 0.22em;
   margin-bottom: 0.1em;
+}
+
+.reveal .marker-underline {
+  text-decoration-line: underline;
+  text-decoration-color: #b19938;
+  text-decoration-thickness: 0.28em;
+  text-underline-offset: -0.08em;
+  text-decoration-skip-ink: none;
+}
+
+.reveal .slides section#license-slide img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0.4rem auto 0;
+  border: 0;
+  box-shadow: none;
 }
