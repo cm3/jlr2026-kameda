@@ -28,6 +28,7 @@ format:
 execute:
   echo: false
 bibliography: refs.bib
+csl: chicago-author-date-ja-no-to.csl
 ---
 
 <!--
